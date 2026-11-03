@@ -46,3 +46,13 @@ Also $p(T) = 0$, if we consider it apply on the standard basis.
 So $p$ is a multiple of the minimal polynomial.
 
 $\square$
+
+### 5E.6
+
+Suppose $𝑉$ is a finite-dimensional complex vector space and
+$𝑆, 𝑇 ∈ ℒ(𝑉)$ commute. Prove that there exist $𝛼, 𝜆 ∈ 𝐂$ such that
+
+$$ 
+\text{range } (S-\alpha I) + \text{range } (T - \lambda I)
+\neq V.
+$$

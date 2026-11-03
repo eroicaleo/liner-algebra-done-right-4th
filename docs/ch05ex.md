@@ -4246,3 +4246,601 @@ So $p \neq q$. Then it's impossible to find
 an invertible operator $𝑆 ∈ ℒ(𝐅^4)$ such that $𝑅 = S^{-1}TS$.
 
 $\square$
+
+### 5D.14
+
+(a) Give an example of a finite-dimensional complex vector space and an
+operator $𝑇$ on that vector space such that $𝑇^2$ is diagonalizable but $𝑇$ is
+not diagonalizable.
+
+**Solution**:
+
+Consider $V = C^2$ and $T(z_1, z_2) = (z_2, 0)$.
+Then the minimal polynomial of $T$ is $p(z) = z^2$.
+So it's not diagonalizable.
+
+On the other hand, $T^2 = 0$, so it's diagonalizable.
+
+$\square$
+
+### 5D.17
+
+Suppose $𝑉$ is finite-dimensional.
+Prove that $ℒ(𝑉)$ has a basis consisting of diagonalizable operators.
+
+**Proof**:
+
+We consider when $V = F^2$. Given the standard basis $e_1, e_2$,
+and the 4 operators $S_1, S_2, S_3, S_4$ and their matrices under
+$e_1, e_2$ is
+
+$$ 
+A_1 = \begin{bmatrix}
+1 & 0 \\
+0 & 0 \\
+\end{bmatrix},
+A_2 = \begin{bmatrix}
+0 & 1 \\
+0 & 0 \\
+\end{bmatrix},
+A_3 = \begin{bmatrix}
+0 & 0 \\
+1 & 0 \\
+\end{bmatrix},
+A_4 = \begin{bmatrix}
+0 & 0 \\
+0 & 1 \\
+\end{bmatrix},
+$$
+
+Then $S_1, S_2, S_3, S_4$ are a basis of $L(V)$.
+
+Now let
+
+$$
+\begin{align*}
+T_1 &= S_1 \\
+T_2 &= S_1 + S_2 \\
+T_3 &= S_3 + S_4 \\
+T_4 &= S_4 \\
+\end{align*} 
+$$
+
+their matrices under $e_1, e_2$ are
+
+$$ 
+B_1 = \begin{bmatrix}
+1 & 0 \\
+0 & 0 \\
+\end{bmatrix},
+B_2 = \begin{bmatrix}
+1 & 1 \\
+0 & 0 \\
+\end{bmatrix},
+B_3 = \begin{bmatrix}
+0 & 0 \\
+1 & 1 \\
+\end{bmatrix},
+B_4 = \begin{bmatrix}
+0 & 0 \\
+0 & 1 \\
+\end{bmatrix},
+$$
+
+Note $T_1$ and $T_4$ are already diagonalizable.
+
+Now note the minimal polynomial of $T_2$ is $p(z) = z(z-1)$.
+This is because, first $B_2$ are upper-triangular matrix, and
+the elements on the diagonal are $0, 1$.
+
+From "5.41 determination of eigenvalues from upper-triangular matrix",
+We know $0,1$ are $T_2$'s eigenvalues.
+Then from "5.58 enough eigenvalues implies diagonalizability", we
+know $T_2$ is diagonalizable.
+
+This argument also holds for $T_3$.
+
+So we found a basis consisting of diagonalizable operators for $F^2$.
+
+In general cases, we can still use this method to construct a basis
+of $L(V)$
+
+Give a basis of $v_1, \cdots, v_m$ of $V$, construct a linear map
+$S_{ij}$ such that it's matrix under this basis is $A_{ij}$ such that
+
+$$ 
+a_{kl} = \begin{cases}
+    1 &\text{if } k = i, l = j\\
+    0 &\text{otherwise}\\
+\end{cases} 
+$$
+
+Then we construct another set of linear map
+$T_{ij}$ such that it's matrix under this basis is $B_{ij}$ such that
+
+$$ 
+b_{kl} = \begin{cases}
+    1 &\text{if } k = i, l = i, j\\
+    0 &\text{otherwise}\\
+\end{cases} 
+$$
+
+So
+
+$$ 
+T_{ij} =
+\begin{cases}
+    S_{ii} + S_{ij} &\text{if } i \neq j \\
+    S_{ii} &\text{if } i = j \\
+\end{cases} 
+
+$$
+
+Now we want to prove $p(z) = z(z-1) = 0$ for any $T_{ij}$.
+Fix $i, j$. If $p \neq i, p \neq j$, then
+
+$$
+\begin{align*}
+S_{ii}(v_p) &= 0 \\
+S_{ij}(v_p) &= 0 \\
+& \Rightarrow \\
+T_{ij}(v_p) &= 0 \\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_p) &= 0
+\end{align*} 
+$$
+
+Now, assume $p = i$, then
+
+$$
+\begin{align*}
+S_{ii}(v_i) &= v_i \\
+S_{ij}(v_i) &= 0 \\
+& \Rightarrow \\
+T_{ij}(v_i) = v_i
+& \Rightarrow \\
+(T_{ij}-I)(v_i) &= 0 \\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_i) &= 0
+\end{align*} 
+$$
+
+Now, assume $p = j$, then
+$$
+\begin{align*}
+S_{ii}(v_i) &= v_i \\
+S_{ij}(v_i) &= 0 \\
+S_{ii}(v_j) &= 0 \\
+S_{ij}(v_j) &= v_i \\
+& \Rightarrow \\
+T_{ij}(v_i) &= v_i \\
+T_{ij}(v_j) &= v_i \\
+& \Rightarrow \\
+(T_{ij}-I)T_{ij}(v_j) &= (T_{ij}-I)v_i = 0\\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_j) &= 0
+\end{align*} 
+$$
+
+With these calculation, $p(z) = z(z-1)$ is a multiple of
+the minimal polynomial of $T_{ij}$.
+
+So $T_{ij}$ is diagonalizable. Furthermore note $S_{ij} = T_{ij} - T_{ii}$,
+and $S_{ij}$ is a basis of $L(V)$, so $T_{ij}$ spans $L(V)$.
+Furthermore, there are $n^2$ of $T_{ij}$, which is $\dim L(V)$,
+so $T_{ij}$ is a basis of $L(V)$.
+
+$\square$
+
+## Section 5E Commuting Operators
+
+### 5E.1
+
+Give an example of two commuting operators $𝑆$, $𝑇$ on $𝐅^4$ such that 
+there is a subspace of $𝐅^4$ that is invariant under $𝑆$ but not under 
+$𝑇$ and there is a subspace of $𝐅^4$ that is invariant under $𝑇$ but not 
+under $𝑆$.
+
+**Solution**:
+
+Let $e_1, e_2, e_3, e_4$ be the standard basis of $F^4$.
+
+Define $S$ as
+$$ 
+S(e_1) = e_2 \\
+S(e_2) = e_1 \\
+S(e_3) = e_3 \\
+S(e_4) = e_4 \\
+$$
+
+Define $T$ as
+
+$$ 
+T(e_1) = e_1 \\
+T(e_2) = e_2 \\
+T(e_3) = e_4 \\
+T(e_4) = e_3 \\
+$$
+
+Now we can check
+
+$$ 
+\begin{align*}
+ST(e_1) &= TS(e_1) = e_2 \\
+ST(e_2) &= TS(e_2) = e_1 \\
+TS(e_3) &= ST(e_3) = e_4 \\
+ST(e_4) &= TS(e_4) = e_3 \\
+\end{align*} 
+$$
+
+So $T, S$ commute. Now consider
+$U = \text{span}(e_2)$, it's invariant under $T$ but not invariant under $S$.
+
+$W = \text{span}(e_3)$, it's invariant under $S$ but not invariant under $T$.
+
+$\square$
+
+### 5E.2
+
+Suppose $ℰ$ is a subset of $ℒ(𝑉)$ and every element of $ℰ$ is 
+diagonalizable.
+Prove that there exists a basis of $𝑉$ with respect to which every element 
+of $ℰ$
+has a diagonal matrix if and only if every pair of elements of $ℰ$ commutes.
+
+**Proof**:
+
+$\Rightarrow$
+
+Assume $v_1, \cdots, v_m$ is a basis such that for any $T \in ℰ$,
+$\mathcal{M}(T)$ is a diagonal matrix.
+
+Then for a pair of operators $S, T \in ℰ$, assume
+$S(v_i) = \lambda_i v_i, T(v_i) = \eta_i v_i$.
+
+$$ 
+TS(v_i) = T(\lambda_i v_i) = \lambda_i T(v_i) = \lambda_i \eta_i v_i \\
+ST(v_i) = S(\eta_i v_i) = \eta_i S(v_i) = \eta_i \lambda_i v_i \\
+$$
+
+So $TS(v_i) = ST(v_i)$.
+
+Then for $v = a_1 v_1 + \cdots + a_m v_m$,
+
+$$ 
+\begin{align*}
+TS(v) &= TS(a_1 v_1 + \cdots + a_m v_m) \\
+&= a_1 TS(v_1) + \cdots + a_m TS(v_m) \\
+&= a_1 \lambda_1 \eta_1 v_1 + \cdots + a_m \lambda_m \eta_m v_m \\
+&= a_1 \eta_1 \lambda_1 v_1 + \cdots + a_m \eta_m \lambda_m v_m \\
+&= a_1 ST(v_1) + \cdots + a_m ST(v_m) \\
+&= ST(a_1 v_1 + \cdots + a_m v_m) \\
+&= ST(v)
+\end{align*} 
+$$
+
+So $S, T$ commute.
+
+$\Leftarrow$
+
+We use induction on the dimension of $V$.
+Assume $\dim V = 1$, then any $v \neq 0$ is a basis of $V$ and also
+is an eigenvector of $V$ for all $T \in ℰ$.
+Assume $T(v) = \lambda_T v$.
+
+So for
+any $T \in ℰ$, $\mathcal{M}(T) = \lambda_T I$ which is
+a diagonal matrix.
+
+Now assume when $\dim V < m$ it holds, and now we need to prove
+the case for $\dim V = m$.
+
+If for every $T \in ℰ$, it only has $1$ eigenvalue, then since
+$T$ is diagonalizable, it's actually a multiple of the identity
+operator, i.e. $T = \lambda I$. Then pick any basis of $V$,
+$v_1, \cdots, v_m$, $\mathcal{M}(T)$ under this basis is a diagonal
+matrix.
+
+Then assume at least there is one operator $T \in ℰ$ which has more than
+$1$ eigenvalues, say $\lambda_1, \cdots, \lambda_p, p > 1$.
+From 5.55 conditions equivalent to diagonalizability, we have
+
+$$ 
+V = E(\lambda_1,T) \oplus \cdots \oplus E(\lambda_p,T)
+$$
+
+Let $U = E(\lambda_1,T)$ and
+$W = E(\lambda_2,T) \oplus \cdots \oplus E(\lambda_p,T)$.
+
+So $V = U \oplus W$. From
+"5.75 eigenspace is invariant under commuting operator", we know,
+for any $S \in ℰ$, $U$ and $W$ are invariant under $S$.
+
+Then we can consider $S|_U$, which is well defined.
+Also, given any $S, S' \in ℰ$, $S|_U, S'|_U$ commute.
+Next, use
+"5.65 restriction of diagonalizable operator to invariant subspace",
+we know $S|_U$ is diagonalizable for all $S \in ℰ$.
+Furthermore, since $U = E(\lambda_1,T)$ and
+$\dim E(\lambda_i,T) > 0, i > 1$,
+so $\dim U < m$. Then we can apply
+the induction to find a basis of $U$, $u_1, \cdots, u_r$ such that
+for any $S \in ℰ$, $\mathcal{M}(S|_U)$ is diagonal under this basis.
+
+Then use "5.55 conditions equivalent to diagonalizability",
+$u_1, \cdots, u_r$ are eigenvectors of $S|_U$ for all $S \in ℰ$.
+
+$W$ is a little bit different.
+Note, $W = E(\lambda_2,T) \oplus \cdots \oplus E(\lambda_p,T)$,
+and each $E(\lambda_i,T)$ is invariant under all $S \in ℰ$,
+so $W$ is invariant under $S \in ℰ$.
+Then use 5.65 again, $S|_W$ is diagonalizable.
+Furthermore, $\dim U > 0$ and $V = U \oplus W$, so $\dim W < m$.
+So, similarly, we can find a basis of $W$, $w_1, \cdots, w_s$, such that
+$w_1, \cdots, w_s$ are eigenvectors of $S|_W$ for all $S \in ℰ$.
+
+Combine them together, $u_1, \cdots, u_r, w_1, \cdots, w_s$ are
+a basis of $V$ since $V = U \oplus W$, and they are all eigenvectors
+for all $S \in ℰ$. Then all $\mathcal{M}(S), S \in ℰ$ are
+diagonal matrices under this basis.
+
+$\square$
+
+### 5E.3
+
+Suppose $𝑆, 𝑇 ∈ ℒ(𝑉)$ are such that $𝑆𝑇 = 𝑇𝑆$. Suppose $𝑝 ∈ 𝒫(𝐅)$.
+
+(a) Prove that $\text{null } 𝑝(𝑆)$ is invariant under $𝑇$.
+
+**Proof**:
+
+Since $TS = ST$, then it's easy to use induction to see
+ $S^i T = T S^i$ for any $i \in \mathbb{N}$.
+
+So if $p(S) = a_0 I + a_1 S + \cdots + a_{m} S^{m}$, then
+
+$$
+\begin{align*}
+p(S)T &= (a_0 I + a_1 S + \cdots + a_{m} S^{m})T \\
+&= a_0 I T + a_1 S T + \cdots + a_{m} S^{m} T \\
+&= T a_0 I + T a_1 S + \cdots + T a_{m} S^{m} \\
+&= T (a_0 I + a_1 S + \cdots + a_{m} S^{m}) \\
+&= T p(S)
+\end{align*} 
+$$
+
+Then $p(S), T$ commute.
+
+Now $\text{null } p(S) = E(0,p(S))$, then from
+"5.75 eigenspace is invariant under commuting operator"
+
+We know $\text{null } 𝑝(𝑆)$ is invariant under $𝑇$.
+
+$\square$
+
+(b) Prove that $\text{range } p(S)$ is invariant under $𝑇$.
+
+**Proof**: Assume $v \in \text{range } p(S)$, and $p(S)(u) = v$.
+
+$$ 
+\begin{align*}
+T(v) &= T(p(S)(u)) \\
+&= p(S)(T(u)) & \quad \text{part (a)}
+\end{align*} 
+$$
+
+So $T(v) \in \text{range } p(S)$.
+So $\text{range } p(S)$ is invariant under $𝑇$.
+
+$\square$
+
+### 5E.4
+
+Prove or give a counterexample: If $𝐴$ is a diagonal matrix and $𝐵$ is an
+upper-triangular matrix of the same size as $𝐴$, then $𝐴$ and $𝐵$ 
+commute.
+
+**Proof**:
+
+Let
+
+$$ 
+A =
+\begin{bmatrix}
+1 & 0 \\
+0 & 2 \\
+\end{bmatrix}
+,
+B =
+\begin{bmatrix}
+4 & 5 \\
+0 & 6 \\
+\end{bmatrix}
+$$ 
+
+Then
+
+$$ 
+AB =
+\begin{bmatrix}
+4 & 5 \\
+0 & 12 \\
+\end{bmatrix}
+,
+BA =
+\begin{bmatrix}
+4 & 10 \\
+0 & 12 \\
+\end{bmatrix}
+$$
+
+So $AB \neq BA$.
+
+$\square$
+
+### 5E.5
+
+Prove that a pair of operators on a finite-dimensional vector space commute
+if and only if their dual operators commute.
+
+**Proof**:
+
+Method 1:
+
+Let $T', S' \in L(V'), \varphi \in V'$, if $ST = TS$ 
+
+$$
+\begin{align*}
+T'S'(\varphi)
+&=T' (\varphi \circ S) \\
+&= (\varphi \circ S) \circ T \\
+&= \varphi \circ (S \circ T) \\
+&= \varphi \circ (T \circ S) \\
+&= (\varphi \circ T) \circ S \\
+&= S' (\varphi \circ T) \\
+&= S'T'(\varphi) \\
+\end{align*} 
+$$
+
+$$ 
+\begin{align*}
+(TS)'
+&= S'T' \\
+&= T'S' \\
+&= (ST)' \\
+\end{align*} 
+$$
+
+So $(ST - TS)' = 0$, for exercise 3F.16, which states
+$T' = 0 \Leftrightarrow T = 0$, we know, $ST = TS$
+
+$\square$
+
+Method 2:
+
+Let $T, S \in L(V)$, $T', S' \in L(V')$ are their dual operators.
+
+Let $v_1, \cdots, v_m$ be a basis of $V$, and
+$\varphi_1, \cdots, \varphi_m$ be their dual basis of $V'$.
+
+Furthur assume under $v_1, \cdots, v_m$,
+the matrices of $T, S$ are
+$A = \mathcal{M}(T), B = \mathcal{M}(S)$.
+And under $\varphi_1, \cdots, \varphi_m$, the matrices of $T', S'$ are
+$\mathcal{M}(T'), \mathcal{M}(S')$.
+
+Then from
+"3.132 matrix of 𝑇′ is transpose of matrix of 𝑇", we know
+$A^t = \mathcal{M}(T'), B^t = \mathcal{M}(S')$
+
+$$
+\begin{align*}
+(AB) &= ((AB)^t)^t \\
+&= (B^t A^t) ^t \\
+(BA) &= ((BA)^t)^t \\
+&= (A^t B^t) ^t \\
+\end{align*} 
+$$
+
+So
+
+$$ 
+\begin{align*}
+TS &= ST \\
+& \Leftrightarrow & \text{5.74 commuting operators correspond to commuting matrices}\\
+AB &= BA \\
+& \Leftrightarrow \\
+(B^t A^t) ^t &= (A^t B^t) ^t \\
+& \Leftrightarrow \\
+B^t A^t &= A^t B^t \\
+& \Leftrightarrow  & \text{5.74 commuting operators correspond to commuting matrices} \\
+S' T' &= T' S'
+\end{align*} 
+$$
+
+$\square$
+
+### 5E.6
+
+Suppose $𝑉$ is a finite-dimensional complex vector space and
+$𝑆, 𝑇 ∈ ℒ(𝑉)$ commute. Prove that there exist $𝛼, 𝜆 ∈ 𝐂$ such that
+
+$$ 
+\text{range } (S-\alpha I) + \text{range } (T - \lambda I)
+\neq V.
+$$
+
+**Proof**:
+
+We consider a simple case where $S, T$ are commute and
+$\text{null } S \cap \text{null } T \neq \{0\}$.
+
+$$
+\begin{align*}
+\text{dim range } T + \text{range } S
+&= \text{dim range } T + \text{dim range } S -
+\dim \text{range } T \cap \text{range } S \\
+&= \dim V + \dim V -
+(\text{dim null } T + \text{dim null } S +
+\dim \text{range } T \cap \text{range } S)
+\end{align*} 
+$$
+Using "5.80 commuting operators are simultaneously upper triangularizable"
+
+### 5E.7
+
+Suppose $𝑉$ is a complex vector space, $𝑆 ∈ ℒ(𝑉)$ is diagonalizable, and
+$𝑇 ∈ ℒ(𝑉)$ commutes with $𝑆$. Prove that there is a basis of $𝑉$ such that $𝑆$ has
+a diagonal matrix with respect to this basis and $𝑇$ has an upper-triangular
+matrix with respect to this basis.
+
+**Proof**:
+
+Let $n = \dim V$.
+We use induction on $n$.
+
+When $n = 1$, pick any vector $v_1$, then it is a basis of $V$.
+And it's also an eigenvector of both $S$ and $T$. So this conclusion holds.
+
+Assume the conclusion holds when $n < k$, we want to show when $n = k$ it also holds.
+Since $S$ is diagonalizable, then from "5.55 conditions equivalent to diagonalizability",
+we know
+
+$$ 
+V = E(\lambda_1,S)  \oplus \cdots \oplus E(\lambda_m,S) 
+$$
+
+If $\dim E(\lambda_1,S) = n$, then it means given any basis $v_1, \cdots, v_n$, the matrix of $S$ w.r.t this
+basis if diagonal.
+
+Using "5.44 necessary and sufficient condition to have an upper-triangular matrix", we know there is a basis
+$v_1, \cdots, v_n$, such that under this basis $𝑇$ has an upper-triangular matrix.
+So this is the basis we need.
+
+If $\dim E(\lambda_1,S) < n$, let $U = E(\lambda_1,S), W = E(\lambda_2,S)  \oplus \cdots \oplus E(\lambda_m,S)$.
+Then $V = U \oplus W$.
+
+Using "5.75 eigenspace is invariant under commuting operator", we know
+$U, W$ are invariant under $T$.
+Then we can restrict $S, T$ on $U, W$ and use induction.
+
+Since $S|_U, T|_U$ commutes and $S|_U$ is diagonalizable, then we can find
+$u_1, \cdots, u_p$ such that $𝑆|_U$ has
+a diagonal matrix with respect to this basis and $𝑇|_U$ has an upper-triangular
+matrix with respect to this basis.
+
+Similarly, Since $S|_W, T|_W$ commutes and $S|_W$ is diagonalizable, then we can find
+$w_1, \cdots, w_q$ such that $𝑆|_W$ has
+a diagonal matrix with respect to this basis and $𝑇|_W$ has an upper-triangular
+matrix with respect to this basis.
+
+Combine $u_1, \cdots, u_p, w_1, \cdots, w_q$ together we get a basis of $V$.
+Note $u_i, w_j$ are all eigenvectors of $S$, so $\mathcal{M}(S)$ is diagonal under this basis.
+
+Also note $\text{span}(u_1, \cdots, u_i)$ is invariant under $T$,
+$\text{span}(u_1, \cdots, u_p, w_1, \cdots, w_j)$ is also invariant under $T$.
+So from "5.39 conditions for upper-triangular matrix", $\mathcal{M}(T)$ is upper triangular.
+
+Then we finish the induction.
+
+$\square$
