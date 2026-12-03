@@ -4263,6 +4263,66 @@ On the other hand, $T^2 = 0$, so it's diagonalizable.
 
 $\square$
 
+### 5D.16
+
+Suppose that $𝑇 ∈ ℒ(𝑉)$ is diagonalizable. Let
+$𝜆_1, …, 𝜆_𝑚$ denote the distinct
+eigenvalues of $𝑇$. Prove that a subspace $𝑈$ of $𝑉$ is 
+invariant under 𝑇 if and
+only if there exist subspaces $𝑈_1, …, 𝑈_𝑚$ of $𝑉$ such 
+that $𝑈_𝑘 ⊆ 𝐸(𝜆_𝑘, 𝑇)$ for
+each $𝑘$ and $𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚$.
+
+**Proof**:
+
+$\Rightarrow$
+
+Since $𝑈$ is invariant under $T$, we can
+consider $T|_U$.
+
+From "5.65 restriction of diagonalizable operator to invariant subspace", 
+we know $T|_U$ is a diagonalizable operator on $𝑈$.
+
+Then from "5.55 conditions equivalent to diagonalizability", we
+know, if $\eta_1, \cdots, \eta_p$ are
+distinct eigenvalues of $T|_U$, then
+
+$$ 
+U = E(\eta_1,T|_U) \oplus \cdots \oplus E(\eta_p,T|_U)
+$$
+
+Since $\eta_i$ is an eigenvalue of $T|_U$, it
+has to be an eigenvalue of $T$,
+say $\eta_i = \lambda_j$, then
+let $U_j = E(\eta_i,T|_U) \subseteq E(\lambda_j,T)$.
+
+If $\lambda_k$ is not an eigenvalue of $T|_U$, then
+let $U_k = \{0\}$.
+
+So we found $𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚$.
+
+$\Leftarrow$
+
+If $𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚$, then let $u \in U$,
+we can find $u_i \in U_i$, such that
+$u = u_1 + \cdots + u_m$.
+
+$$
+\begin{align*}
+T(u)
+&= T(u_1 + \cdots + u_m) \\
+&= T(u_1) + \cdots + T(u_m) \\
+&= \lambda_1 u_1 + \cdots + \lambda_m u_m \\
+&\in U_1 + \cdots + U_m \\
+&= 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚 \\
+&= U
+\end{align*} 
+$$
+
+So $U$ is invariant under $T$
+
+$\square$
+
 ### 5D.17
 
 Suppose $𝑉$ is finite-dimensional.
@@ -4429,6 +4489,82 @@ So $T_{ij}$ is diagonalizable. Furthermore note $S_{ij} = T_{ij} - T_{ii}$,
 and $S_{ij}$ is a basis of $L(V)$, so $T_{ij}$ spans $L(V)$.
 Furthermore, there are $n^2$ of $T_{ij}$, which is $\dim L(V)$,
 so $T_{ij}$ is a basis of $L(V)$.
+
+$\square$
+
+### 5D.18
+
+Suppose that $𝑇 ∈ ℒ(𝑉)$ is diagonalizable and $𝑈$ is a subspace of $𝑉$ that is
+invariant under $𝑇$. Prove that the quotient operator $𝑇/𝑈$ is a diagonalizable
+operator on $𝑉/𝑈$.
+
+The quotient operator $𝑇/𝑈$ was defined in Exercise 38 in Section 5A.
+
+**Proof**:
+
+From exercise 5B.25 (a), we know that the minimal polynomial of $𝑇$ is a polynomial
+multiple of the minimal polynomial of the quotient operator $𝑇/𝑈$.
+
+Since $T$ is diagonalizable, then from
+"5.62 necessary and sufficient condition for diagonalizability",
+we know
+the minimal polynomial of $𝑇$ equals $(𝑧 − 𝜆_1)⋯(𝑧 − 𝜆_𝑚)$ for some
+list of distinct numbers $𝜆_1, …, 𝜆_𝑚 ∈ 𝐅$.
+
+Then the minimal polynomial of $T/U$ equals $(𝑧 − \eta_1)⋯(𝑧 − \eta_p)$ with
+$\eta_i = \lambda_j$ for some $j$.
+
+So $\eta_1, \cdots, \eta_p$ are distinct numbers.
+
+So the quotient operator $𝑇/𝑈$ is a diagonalizable operator on $𝑉/𝑈$.
+
+### 5D.19
+
+Prove or give a counterexample: If $𝑇 ∈ ℒ(𝑉)$ and there exists a subspace $𝑈$
+of $𝑉$ that is invariant under $𝑇$ such that $𝑇|𝑈$ and $𝑇/𝑈$ are both diagonalizable,
+then $𝑇$ is diagonalizable.
+
+See Exercise 13 in Section 5C for an analogous statement about upper-
+triangular matrices.
+
+**Proof**:
+
+We will give a counterexample.
+
+We consider $V = \mathbb{R}^2$, $T(a,b) = (b, 0)$, $U = \text{span}(e_1)$.
+So $T(v) \in U$ for any $v \in V$.
+
+Then for $v + U \in V/U$,
+
+$$
+(T/U) (v + U) = T(v) + U = 0 + U
+$$
+
+It means the minimal polynomial of $T/U$ is $z$.
+
+Next, if $v \in U$, then $v = (a, 0)$. Then $T(v) = (0,0)$.
+It means the minimal polynomial of $T|_U$ is $z$.
+
+So from "5.62 necessary and sufficient condition for diagonalizability",
+$𝑇|𝑈$ and $𝑇/𝑈$ are both diagonalizable.
+
+On the other hand, $T^2(e_2) = T(e_1) = 0, T^2(e_1) = T(0) = 0$, also note
+$T(e^2) = e_1 \neq 0$.
+It means the minimal polynomial of $T$ is $z^2$.
+Then $𝑇$ is not diagonalizable.
+
+$\square$
+
+### 5D.20
+
+Suppose $𝑉$ is finite-dimensional and $𝑇 ∈ ℒ(𝑉)$. Prove that $𝑇$ is diagonaliz-
+able if and only if the dual operator $𝑇′$ is diagonalizable.
+
+**Proof**: We just need to use the exercise 5B.28, which states
+the minimal polynomial of $𝑇′ ∈ ℒ(𝑉′)$ equals the minimal polynomial of $𝑇$.
+
+Then we can use "5.62 necessary and sufficient condition for diagonalizability" to show
+$𝑇$ is diagonalizable if and only if the dual operator $𝑇′$ is diagonalizable.
 
 $\square$
 
@@ -4842,5 +4978,251 @@ $\text{span}(u_1, \cdots, u_p, w_1, \cdots, w_j)$ is also invariant under $T$.
 So from "5.39 conditions for upper-triangular matrix", $\mathcal{M}(T)$ is upper triangular.
 
 Then we finish the induction.
+
+$\square$
+
+### 5E.8
+
+Suppose $𝑚 = 3$ in Example 5.72 and $𝐷_𝑥, 𝐷_𝑦$ are the commuting partial
+differentiation operators on $𝒫_3(𝐑^2)$ from that example. Find a basis of
+$𝒫_3(𝐑^2)$ with respect to which $𝐷_𝑥$ and $𝐷_𝑦$ each have an upper-triangular
+matrix.
+
+**Proof**:
+
+Consider the following basis of $𝒫_3(𝐑^2)$:
+
+$$ 
+1, x, y, x^2, xy, y^2, x^3, x^2 y, x y^2, y^3
+$$
+
+$$ 
+\begin{align*}
+D_x(1) &= 0 \in \text{span}(1) \\
+D_x(x) &= 1 \in \text{span}(1, x) \\
+D_x(y) &= 0 \in \text{span}(1, x, y) \\
+D_x(x^2) &= 2x \in \text{span}(1, x, y, x^2) \\
+D_x(xy) &= y \in \text{span}(1, x, y, x^2, xy) \\
+D_x(y^2) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2) \\
+D_x(x^3) &= 3x^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3) \\
+D_x(x^2y) &= 2xy \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y) \\
+D_x(x y^2) &= y^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2) \\
+D_x(y^3) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2, y^3) \\
+\end{align*}
+$$
+
+Also we have
+
+$$ 
+\begin{align*}
+D_y(1) &= 0 \in \text{span}(1) \\
+D_y(x) &= 0 \in \text{span}(1, x) \\
+D_y(y) &= 1 \in \text{span}(1, x, y) \\
+D_y(x^2) &= 0 \in \text{span}(1, x, y, x^2) \\
+D_y(xy) &= x \in \text{span}(1, x, y, x^2, xy) \\
+D_y(y^2) &= 2y \in \text{span}(1, x, y, x^2, xy, y^2) \\
+D_y(x^3) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2, x^3) \\
+D_y(x^2y) &= x^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y) \\
+D_y(x y^2) &= 2xy \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2) \\
+D_y(y^3) &= 3y^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2, y^3) \\
+\end{align*}
+$$
+
+Based on "5.39 conditions for upper-triangular matrix", both $\mathcal{M}(D_x)$ and $\mathcal{M}(D_y)$
+are upper triangular.
+
+$\square$
+
+### 5E.9
+
+Suppose $𝑉$ is a finite-dimensional nonzero complex vector space. Suppose
+that $ℰ ⊆ ℒ(𝑉)$ is such that $𝑆$ and $𝑇$ commute for all $𝑆, 𝑇 ∈ ℰ$.
+
+(a) Prove that there is a vector in $𝑉$ that is an eigenvector for every element
+of $ℰ$.
+
+**Proof**:
+
+We use induction on $n = \dim V$.
+
+If $n = 1$, then given any nonzero $v \in V$, for any $S \in ℒ(V)$,
+$v$ is an eigenvector of $S$. So the statement holds.
+
+Assume the statement holds for all $n < k$.
+Now assume $n = k$.
+Since $V$ is a finite-dimensional nonzero complex vector space,
+for any $S \in ℰ$, it has at least one eigenvalue $\lambda_S$.
+
+If for all $S \in ℰ$, $E(\lambda_S,S) = V$, then we can pick
+any nonzero $v \in V$. We have $v \in V = E(\lambda_S,S)$.
+So $v$ is eigenvector of $S$.
+
+If not, we can find $S$ such that
+$\dim E(\lambda_S,S) < \dim V = k$.
+Use "5.75 eigenspace is invariant under commuting operator",
+we know for any $T \in ℰ$, $E(\lambda_S,S)$ is invariant
+under $T$. Let $U = E(\lambda_S,S)$, we can consider
+$T|_U$. Note $U \neq \{0\}$.
+Since $T, R$ commute, so does $R|_U, T|_U$.
+Then we can apply the induction.
+We can find a vector $v \in U$
+which is an eigenvector for every $T|_U$, then it's also
+an eigenvector of $T$. So the statement also holds for
+$n = k$. We completed the induction.
+
+$\square$
+
+(b) Prove that there is a basis of $𝑉$ with respect to which
+every element of $ℰ$ has an upper-triangular matrix.
+
+**Proof**:
+
+We use induction on $n = \dim V$ again.
+
+When $n = 1$, the matrix of every element of $ℰ$ is a 1 by 1
+matrix, so it's an upper-triangular matrix.
+
+Assume when $n < k$ the statement holds.
+Now assume $n = k$. The rest of the proof follows exactly
+the same steps of the proof of
+"5.80 commuting operators are simultaneously upper 
+triangularizable" where when $ℰ$ has only two elements.
+
+Here are the details:
+
+Using part (a), we can find $v_1$, which is an eigenvector
+of every element of $ℰ$.
+
+So we can find $W$ such that
+
+$$ 
+V = \text{span}(𝑣_1) \oplus W
+$$
+
+Define a linear map $𝑃 ∶ 𝑉 → 𝑊$ by
+
+$$ 
+𝑃(𝑎 𝑣_1 + 𝑤) = 𝑤
+$$
+
+We define 
+
+$$ 
+\hat{ℰ} = \{\hat{S} | \hat{S} = P \circ S|_W \text{ for some } S \in ℰ\}
+$$
+
+Consider $\hat{ℰ} \subseteq L(W)$ that $\hat{S}$ is well 
+defined because $\hat{S}(w) = P(S(w)) \in W$.
+
+Furthermore, we shall see if $\hat{S}, \hat{T} \in \hat{ℰ}$,
+then they commute.
+
+Let $T(w) = a v_1 + w_0, w_0 \in W$, so
+$P(T(w)) = w_0 = T(w) - a v_1$.
+
+Also , since $v_1$ is an eigenvector
+of $S$, then there exists $b$ such that
+$S(v_1) = b v_1$. Then we can have the
+following:
+
+$$
+\begin{align*}
+\hat{S} \hat{T} (w)
+&= \hat{S} P(T(w)) \\
+&= \hat{S} (T(w) - a v_1) \\
+&= PS(T(w) - a v_1) \\
+&= P(S(T(w))) - aPS(v_1) \\
+&= P(S(T(w))) - abP(v_1) \\
+&= P(S(T(w))) \\
+\end{align*} 
+$$
+
+Similarly,
+
+$$ 
+\hat{T} \hat{S} (w) = P(T(S(w)))
+$$
+
+Since $TS = ST$ then $P(S(T(w))) = P(T(S(w)))$ 
+So $\hat{S}, \hat{T}$ commute.
+
+Furthermore, since $V = \text{span}(𝑣_1) \oplus W$, we have $\dim W = k - 1$.
+So we can use the induction and find a basis
+$v_2, \cdots, v_n$ of $W$ such that for any
+$\hat{S} \in \hat{ℰ}$, $\mathcal{M}(\hat{S})$ is
+upper triangular under this basis.
+
+Then from "5.39 conditions for upper-triangular matrix",
+we know $\hat{S}(v_p) \in \text{span}(𝑣_2, \cdots, 𝑣_p)$
+for each $p = 2, \dots, k$.
+
+Also note, again since $V = \text{span}(𝑣_1) \oplus W$,
+$v_1, \cdots, v_k$ is a basis of $V$.
+
+We just need to prove for any $S \in ℰ$, $\mathcal{M}(S)$ is
+upper triangular under this basis.
+
+First, since $v_1$ is an eigenvector of $S$,
+$S(v_1) = a_1 v_1 \in \text{span}(𝑣_1)$ 
+
+Next,
+
+$$
+\begin{align*}
+S(v_2) &= a_2 v_1 + P(S(v_2)) \\
+&=a_2 v_1 + \hat{S}(v_2)
+\end{align*} 
+$$
+
+Since $a_2 v_1 \in \text{span}(𝑣_1), \hat{S}(v_2) \in \text{span}(𝑣_2)$, we have $S(v_2) \in \text{span}(𝑣_1, 𝑣_2)$.
+
+Furthermore, for $p > 2$,
+
+$$
+\begin{align*}
+S(v_p) &= a_p v_1 + P(S(v_p)) \\
+&=a_p v_1 + \hat{S}(v_p) \\
+&\in \text{span}(𝑣_1, \cdots, 𝑣_p)
+\end{align*} 
+$$
+
+Then use "5.39 conditions for upper-triangular matrix" again,
+we know $\mathcal{M}(S)$ is
+upper triangular under $v_1, \cdots, v_k$.
+This completes the induction.
+
+$\square$
+
+### 5E.10
+
+Give an example of two commuting operators $𝑆, 𝑇$ on a finite-dimensional
+real vector space such that $𝑆 + 𝑇$ has a eigenvalue that does not equal an
+eigenvalue of $𝑆$ plus an eigenvalue of $𝑇$ and $𝑆𝑇$ has a eigenvalue that does
+not equal an eigenvalue of $𝑆$ times an eigenvalue of $𝑇$.
+
+**Proof**:
+
+We consider $V = \mathbb{R}^2$.
+Let $S$ be the rotation counterclockwise
+by $135^\circ$ and $T$ be
+the rotation counterclockwise by
+$225^\circ$.
+
+First $S, T$ commute because
+$ST = TS = I$, i.e. rotates $360^\circ$.
+
+Next for any $v \neq 0$, $S(v)$ is $v$
+rotating
+counterclockwise by $135^\circ$, so
+$S(v) \neq kv$ for any $k \in \mathbb{R}$.
+So $S$ does not have any eigenvalue.
+
+Similar for $T$, which does not
+have any eigenvalue.
+
+However, $S+T = -\sqrt[]{2}I$, so
+$-\sqrt[]{2}$ is an eigenvalue.
+
+$ST = I$, so $1$ is an eigenvalue.
 
 $\square$
