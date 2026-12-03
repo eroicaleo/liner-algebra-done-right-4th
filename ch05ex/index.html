@@ -288,6 +288,42 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#5d10">5D.10</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d14">5D.14</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d16">5D.16</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d17">5D.17</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d18">5D.18</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d19">5D.19</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d20">5D.20</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#section-5e-commuting-operators">Section 5E Commuting Operators</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#5e1">5E.1</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e2">5E.2</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e3">5E.3</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e4">5E.4</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e5">5E.5</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e6">5E.6</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e7">5E.7</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e8">5E.8</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e9">5E.9</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5e10">5E.10</a>
+    </li>
         </ul>
     </li>
     </ul>
@@ -3969,6 +4005,864 @@ eigenvalues, but their minimal polynomials are not the same.</p>
 <p>Then it's minimal polynomial is <script type="math/tex">q(z) = (z-2)(z-6)(z-7)^2</script>.</p>
 <p>So <script type="math/tex">p \neq q</script>. Then it's impossible to find
 an invertible operator <script type="math/tex">𝑆 ∈ ℒ(𝐅^4)</script> such that <script type="math/tex">𝑅 = S^{-1}TS</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d14">5D.14</h3>
+<p>(a) Give an example of a finite-dimensional complex vector space and an
+operator <script type="math/tex">𝑇</script> on that vector space such that <script type="math/tex">𝑇^2</script> is diagonalizable but <script type="math/tex">𝑇</script> is
+not diagonalizable.</p>
+<p><strong>Solution</strong>:</p>
+<p>Consider <script type="math/tex">V = C^2</script> and <script type="math/tex">T(z_1, z_2) = (z_2, 0)</script>.
+Then the minimal polynomial of <script type="math/tex">T</script> is <script type="math/tex">p(z) = z^2</script>.
+So it's not diagonalizable.</p>
+<p>On the other hand, <script type="math/tex">T^2 = 0</script>, so it's diagonalizable.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d16">5D.16</h3>
+<p>Suppose that <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> is diagonalizable. Let
+<script type="math/tex">𝜆_1, …, 𝜆_𝑚</script> denote the distinct
+eigenvalues of <script type="math/tex">𝑇</script>. Prove that a subspace <script type="math/tex">𝑈</script> of <script type="math/tex">𝑉</script> is 
+invariant under 𝑇 if and
+only if there exist subspaces <script type="math/tex">𝑈_1, …, 𝑈_𝑚</script> of <script type="math/tex">𝑉</script> such 
+that <script type="math/tex">𝑈_𝑘 ⊆ 𝐸(𝜆_𝑘, 𝑇)</script> for
+each <script type="math/tex">𝑘</script> and <script type="math/tex">𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚</script>.</p>
+<p><strong>Proof</strong>:</p>
+<p>
+<script type="math/tex">\Rightarrow</script>
+</p>
+<p>Since <script type="math/tex">𝑈</script> is invariant under <script type="math/tex">T</script>, we can
+consider <script type="math/tex">T|_U</script>.</p>
+<p>From "5.65 restriction of diagonalizable operator to invariant subspace", 
+we know <script type="math/tex">T|_U</script> is a diagonalizable operator on <script type="math/tex">𝑈</script>.</p>
+<p>Then from "5.55 conditions equivalent to diagonalizability", we
+know, if <script type="math/tex">\eta_1, \cdots, \eta_p</script> are
+distinct eigenvalues of <script type="math/tex">T|_U</script>, then</p>
+<p>
+<script type="math/tex; mode=display"> 
+U = E(\eta_1,T|_U) \oplus \cdots \oplus E(\eta_p,T|_U)
+</script>
+</p>
+<p>Since <script type="math/tex">\eta_i</script> is an eigenvalue of <script type="math/tex">T|_U</script>, it
+has to be an eigenvalue of <script type="math/tex">T</script>,
+say <script type="math/tex">\eta_i = \lambda_j</script>, then
+let <script type="math/tex">U_j = E(\eta_i,T|_U) \subseteq E(\lambda_j,T)</script>.</p>
+<p>If <script type="math/tex">\lambda_k</script> is not an eigenvalue of <script type="math/tex">T|_U</script>, then
+let <script type="math/tex">U_k = \{0\}</script>.</p>
+<p>So we found <script type="math/tex">𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚</script>.</p>
+<p>
+<script type="math/tex">\Leftarrow</script>
+</p>
+<p>If <script type="math/tex">𝑈 = 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚</script>, then let <script type="math/tex">u \in U</script>,
+we can find <script type="math/tex">u_i \in U_i</script>, such that
+<script type="math/tex">u = u_1 + \cdots + u_m</script>.</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+T(u)
+&= T(u_1 + \cdots + u_m) \\
+&= T(u_1) + \cdots + T(u_m) \\
+&= \lambda_1 u_1 + \cdots + \lambda_m u_m \\
+&\in U_1 + \cdots + U_m \\
+&= 𝑈_1 ⊕ ⋯ ⊕ 𝑈_𝑚 \\
+&= U
+\end{align*} 
+</script>
+</p>
+<p>So <script type="math/tex">U</script> is invariant under <script type="math/tex">T</script>
+</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d17">5D.17</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is finite-dimensional.
+Prove that <script type="math/tex">ℒ(𝑉)</script> has a basis consisting of diagonalizable operators.</p>
+<p><strong>Proof</strong>:</p>
+<p>We consider when <script type="math/tex">V = F^2</script>. Given the standard basis <script type="math/tex">e_1, e_2</script>,
+and the 4 operators <script type="math/tex">S_1, S_2, S_3, S_4</script> and their matrices under
+<script type="math/tex">e_1, e_2</script> is</p>
+<p>
+<script type="math/tex; mode=display"> 
+A_1 = \begin{bmatrix}
+1 & 0 \\
+0 & 0 \\
+\end{bmatrix},
+A_2 = \begin{bmatrix}
+0 & 1 \\
+0 & 0 \\
+\end{bmatrix},
+A_3 = \begin{bmatrix}
+0 & 0 \\
+1 & 0 \\
+\end{bmatrix},
+A_4 = \begin{bmatrix}
+0 & 0 \\
+0 & 1 \\
+\end{bmatrix},
+</script>
+</p>
+<p>Then <script type="math/tex">S_1, S_2, S_3, S_4</script> are a basis of <script type="math/tex">L(V)</script>.</p>
+<p>Now let</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+T_1 &= S_1 \\
+T_2 &= S_1 + S_2 \\
+T_3 &= S_3 + S_4 \\
+T_4 &= S_4 \\
+\end{align*} 
+</script>
+</p>
+<p>their matrices under <script type="math/tex">e_1, e_2</script> are</p>
+<p>
+<script type="math/tex; mode=display"> 
+B_1 = \begin{bmatrix}
+1 & 0 \\
+0 & 0 \\
+\end{bmatrix},
+B_2 = \begin{bmatrix}
+1 & 1 \\
+0 & 0 \\
+\end{bmatrix},
+B_3 = \begin{bmatrix}
+0 & 0 \\
+1 & 1 \\
+\end{bmatrix},
+B_4 = \begin{bmatrix}
+0 & 0 \\
+0 & 1 \\
+\end{bmatrix},
+</script>
+</p>
+<p>Note <script type="math/tex">T_1</script> and <script type="math/tex">T_4</script> are already diagonalizable.</p>
+<p>Now note the minimal polynomial of <script type="math/tex">T_2</script> is <script type="math/tex">p(z) = z(z-1)</script>.
+This is because, first <script type="math/tex">B_2</script> are upper-triangular matrix, and
+the elements on the diagonal are <script type="math/tex">0, 1</script>.</p>
+<p>From "5.41 determination of eigenvalues from upper-triangular matrix",
+We know <script type="math/tex">0,1</script> are <script type="math/tex">T_2</script>'s eigenvalues.
+Then from "5.58 enough eigenvalues implies diagonalizability", we
+know <script type="math/tex">T_2</script> is diagonalizable.</p>
+<p>This argument also holds for <script type="math/tex">T_3</script>.</p>
+<p>So we found a basis consisting of diagonalizable operators for <script type="math/tex">F^2</script>.</p>
+<p>In general cases, we can still use this method to construct a basis
+of <script type="math/tex">L(V)</script>
+</p>
+<p>Give a basis of <script type="math/tex">v_1, \cdots, v_m</script> of <script type="math/tex">V</script>, construct a linear map
+<script type="math/tex">S_{ij}</script> such that it's matrix under this basis is <script type="math/tex">A_{ij}</script> such that</p>
+<p>
+<script type="math/tex; mode=display"> 
+a_{kl} = \begin{cases}
+    1 &\text{if } k = i, l = j\\
+    0 &\text{otherwise}\\
+\end{cases} 
+</script>
+</p>
+<p>Then we construct another set of linear map
+<script type="math/tex">T_{ij}</script> such that it's matrix under this basis is <script type="math/tex">B_{ij}</script> such that</p>
+<p>
+<script type="math/tex; mode=display"> 
+b_{kl} = \begin{cases}
+    1 &\text{if } k = i, l = i, j\\
+    0 &\text{otherwise}\\
+\end{cases} 
+</script>
+</p>
+<p>So</p>
+<p>$$ 
+T_{ij} =
+<script type="math/tex; mode=display">\begin{cases}
+    S_{ii} + S_{ij} &\text{if } i \neq j \\
+    S_{ii} &\text{if } i = j \\
+\end{cases}</script>
+</p>
+<p>$$</p>
+<p>Now we want to prove <script type="math/tex">p(z) = z(z-1) = 0</script> for any <script type="math/tex">T_{ij}</script>.
+Fix <script type="math/tex">i, j</script>. If <script type="math/tex">p \neq i, p \neq j</script>, then</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+S_{ii}(v_p) &= 0 \\
+S_{ij}(v_p) &= 0 \\
+& \Rightarrow \\
+T_{ij}(v_p) &= 0 \\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_p) &= 0
+\end{align*} 
+</script>
+</p>
+<p>Now, assume <script type="math/tex">p = i</script>, then</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+S_{ii}(v_i) &= v_i \\
+S_{ij}(v_i) &= 0 \\
+& \Rightarrow \\
+T_{ij}(v_i) = v_i
+& \Rightarrow \\
+(T_{ij}-I)(v_i) &= 0 \\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_i) &= 0
+\end{align*} 
+</script>
+</p>
+<p>Now, assume <script type="math/tex">p = j</script>, then
+<script type="math/tex; mode=display">
+\begin{align*}
+S_{ii}(v_i) &= v_i \\
+S_{ij}(v_i) &= 0 \\
+S_{ii}(v_j) &= 0 \\
+S_{ij}(v_j) &= v_i \\
+& \Rightarrow \\
+T_{ij}(v_i) &= v_i \\
+T_{ij}(v_j) &= v_i \\
+& \Rightarrow \\
+(T_{ij}-I)T_{ij}(v_j) &= (T_{ij}-I)v_i = 0\\
+& \Rightarrow \\
+T_{ij}(T_{ij}-I)(v_j) &= 0
+\end{align*} 
+</script>
+</p>
+<p>With these calculation, <script type="math/tex">p(z) = z(z-1)</script> is a multiple of
+the minimal polynomial of <script type="math/tex">T_{ij}</script>.</p>
+<p>So <script type="math/tex">T_{ij}</script> is diagonalizable. Furthermore note <script type="math/tex">S_{ij} = T_{ij} - T_{ii}</script>,
+and <script type="math/tex">S_{ij}</script> is a basis of <script type="math/tex">L(V)</script>, so <script type="math/tex">T_{ij}</script> spans <script type="math/tex">L(V)</script>.
+Furthermore, there are <script type="math/tex">n^2</script> of <script type="math/tex">T_{ij}</script>, which is <script type="math/tex">\dim L(V)</script>,
+so <script type="math/tex">T_{ij}</script> is a basis of <script type="math/tex">L(V)</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d18">5D.18</h3>
+<p>Suppose that <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> is diagonalizable and <script type="math/tex">𝑈</script> is a subspace of <script type="math/tex">𝑉</script> that is
+invariant under <script type="math/tex">𝑇</script>. Prove that the quotient operator <script type="math/tex">𝑇/𝑈</script> is a diagonalizable
+operator on <script type="math/tex">𝑉/𝑈</script>.</p>
+<p>The quotient operator <script type="math/tex">𝑇/𝑈</script> was defined in Exercise 38 in Section 5A.</p>
+<p><strong>Proof</strong>:</p>
+<p>From exercise 5B.25 (a), we know that the minimal polynomial of <script type="math/tex">𝑇</script> is a polynomial
+multiple of the minimal polynomial of the quotient operator <script type="math/tex">𝑇/𝑈</script>.</p>
+<p>Since <script type="math/tex">T</script> is diagonalizable, then from
+"5.62 necessary and sufficient condition for diagonalizability",
+we know
+the minimal polynomial of <script type="math/tex">𝑇</script> equals <script type="math/tex">(𝑧 − 𝜆_1)⋯(𝑧 − 𝜆_𝑚)</script> for some
+list of distinct numbers <script type="math/tex">𝜆_1, …, 𝜆_𝑚 ∈ 𝐅</script>.</p>
+<p>Then the minimal polynomial of <script type="math/tex">T/U</script> equals <script type="math/tex">(𝑧 − \eta_1)⋯(𝑧 − \eta_p)</script> with
+<script type="math/tex">\eta_i = \lambda_j</script> for some <script type="math/tex">j</script>.</p>
+<p>So <script type="math/tex">\eta_1, \cdots, \eta_p</script> are distinct numbers.</p>
+<p>So the quotient operator <script type="math/tex">𝑇/𝑈</script> is a diagonalizable operator on <script type="math/tex">𝑉/𝑈</script>.</p>
+<h3 id="5d19">5D.19</h3>
+<p>Prove or give a counterexample: If <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> and there exists a subspace <script type="math/tex">𝑈</script>
+of <script type="math/tex">𝑉</script> that is invariant under <script type="math/tex">𝑇</script> such that <script type="math/tex">𝑇|𝑈</script> and <script type="math/tex">𝑇/𝑈</script> are both diagonalizable,
+then <script type="math/tex">𝑇</script> is diagonalizable.</p>
+<p>See Exercise 13 in Section 5C for an analogous statement about upper-
+triangular matrices.</p>
+<p><strong>Proof</strong>:</p>
+<p>We will give a counterexample.</p>
+<p>We consider <script type="math/tex">V = \mathbb{R}^2</script>, <script type="math/tex">T(a,b) = (b, 0)</script>, <script type="math/tex">U = \text{span}(e_1)</script>.
+So <script type="math/tex">T(v) \in U</script> for any <script type="math/tex">v \in V</script>.</p>
+<p>Then for <script type="math/tex">v + U \in V/U</script>,</p>
+<p>
+<script type="math/tex; mode=display">
+(T/U) (v + U) = T(v) + U = 0 + U
+</script>
+</p>
+<p>It means the minimal polynomial of <script type="math/tex">T/U</script> is <script type="math/tex">z</script>.</p>
+<p>Next, if <script type="math/tex">v \in U</script>, then <script type="math/tex">v = (a, 0)</script>. Then <script type="math/tex">T(v) = (0,0)</script>.
+It means the minimal polynomial of <script type="math/tex">T|_U</script> is <script type="math/tex">z</script>.</p>
+<p>So from "5.62 necessary and sufficient condition for diagonalizability",
+<script type="math/tex">𝑇|𝑈</script> and <script type="math/tex">𝑇/𝑈</script> are both diagonalizable.</p>
+<p>On the other hand, <script type="math/tex">T^2(e_2) = T(e_1) = 0, T^2(e_1) = T(0) = 0</script>, also note
+<script type="math/tex">T(e^2) = e_1 \neq 0</script>.
+It means the minimal polynomial of <script type="math/tex">T</script> is <script type="math/tex">z^2</script>.
+Then <script type="math/tex">𝑇</script> is not diagonalizable.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d20">5D.20</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is finite-dimensional and <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script>. Prove that <script type="math/tex">𝑇</script> is diagonaliz-
+able if and only if the dual operator <script type="math/tex">𝑇′</script> is diagonalizable.</p>
+<p><strong>Proof</strong>: We just need to use the exercise 5B.28, which states
+the minimal polynomial of <script type="math/tex">𝑇′ ∈ ℒ(𝑉′)</script> equals the minimal polynomial of <script type="math/tex">𝑇</script>.</p>
+<p>Then we can use "5.62 necessary and sufficient condition for diagonalizability" to show
+<script type="math/tex">𝑇</script> is diagonalizable if and only if the dual operator <script type="math/tex">𝑇′</script> is diagonalizable.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h2 id="section-5e-commuting-operators">Section 5E Commuting Operators</h2>
+<h3 id="5e1">5E.1</h3>
+<p>Give an example of two commuting operators <script type="math/tex">𝑆</script>, <script type="math/tex">𝑇</script> on <script type="math/tex">𝐅^4</script> such that 
+there is a subspace of <script type="math/tex">𝐅^4</script> that is invariant under <script type="math/tex">𝑆</script> but not under 
+<script type="math/tex">𝑇</script> and there is a subspace of <script type="math/tex">𝐅^4</script> that is invariant under <script type="math/tex">𝑇</script> but not 
+under <script type="math/tex">𝑆</script>.</p>
+<p><strong>Solution</strong>:</p>
+<p>Let <script type="math/tex">e_1, e_2, e_3, e_4</script> be the standard basis of <script type="math/tex">F^4</script>.</p>
+<p>Define <script type="math/tex">S</script> as
+<script type="math/tex; mode=display"> 
+S(e_1) = e_2 \\
+S(e_2) = e_1 \\
+S(e_3) = e_3 \\
+S(e_4) = e_4 \\
+</script>
+</p>
+<p>Define <script type="math/tex">T</script> as</p>
+<p>
+<script type="math/tex; mode=display"> 
+T(e_1) = e_1 \\
+T(e_2) = e_2 \\
+T(e_3) = e_4 \\
+T(e_4) = e_3 \\
+</script>
+</p>
+<p>Now we can check</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+ST(e_1) &= TS(e_1) = e_2 \\
+ST(e_2) &= TS(e_2) = e_1 \\
+TS(e_3) &= ST(e_3) = e_4 \\
+ST(e_4) &= TS(e_4) = e_3 \\
+\end{align*} 
+</script>
+</p>
+<p>So <script type="math/tex">T, S</script> commute. Now consider
+<script type="math/tex">U = \text{span}(e_2)</script>, it's invariant under <script type="math/tex">T</script> but not invariant under <script type="math/tex">S</script>.</p>
+<p>
+<script type="math/tex">W = \text{span}(e_3)</script>, it's invariant under <script type="math/tex">S</script> but not invariant under <script type="math/tex">T</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e2">5E.2</h3>
+<p>Suppose <script type="math/tex">ℰ</script> is a subset of <script type="math/tex">ℒ(𝑉)</script> and every element of <script type="math/tex">ℰ</script> is 
+diagonalizable.
+Prove that there exists a basis of <script type="math/tex">𝑉</script> with respect to which every element 
+of <script type="math/tex">ℰ</script>
+has a diagonal matrix if and only if every pair of elements of <script type="math/tex">ℰ</script> commutes.</p>
+<p><strong>Proof</strong>:</p>
+<p>
+<script type="math/tex">\Rightarrow</script>
+</p>
+<p>Assume <script type="math/tex">v_1, \cdots, v_m</script> is a basis such that for any <script type="math/tex">T \in ℰ</script>,
+<script type="math/tex">\mathcal{M}(T)</script> is a diagonal matrix.</p>
+<p>Then for a pair of operators <script type="math/tex">S, T \in ℰ</script>, assume
+<script type="math/tex">S(v_i) = \lambda_i v_i, T(v_i) = \eta_i v_i</script>.</p>
+<p>
+<script type="math/tex; mode=display"> 
+TS(v_i) = T(\lambda_i v_i) = \lambda_i T(v_i) = \lambda_i \eta_i v_i \\
+ST(v_i) = S(\eta_i v_i) = \eta_i S(v_i) = \eta_i \lambda_i v_i \\
+</script>
+</p>
+<p>So <script type="math/tex">TS(v_i) = ST(v_i)</script>.</p>
+<p>Then for <script type="math/tex">v = a_1 v_1 + \cdots + a_m v_m</script>,</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+TS(v) &= TS(a_1 v_1 + \cdots + a_m v_m) \\
+&= a_1 TS(v_1) + \cdots + a_m TS(v_m) \\
+&= a_1 \lambda_1 \eta_1 v_1 + \cdots + a_m \lambda_m \eta_m v_m \\
+&= a_1 \eta_1 \lambda_1 v_1 + \cdots + a_m \eta_m \lambda_m v_m \\
+&= a_1 ST(v_1) + \cdots + a_m ST(v_m) \\
+&= ST(a_1 v_1 + \cdots + a_m v_m) \\
+&= ST(v)
+\end{align*} 
+</script>
+</p>
+<p>So <script type="math/tex">S, T</script> commute.</p>
+<p>
+<script type="math/tex">\Leftarrow</script>
+</p>
+<p>We use induction on the dimension of <script type="math/tex">V</script>.
+Assume <script type="math/tex">\dim V = 1</script>, then any <script type="math/tex">v \neq 0</script> is a basis of <script type="math/tex">V</script> and also
+is an eigenvector of <script type="math/tex">V</script> for all <script type="math/tex">T \in ℰ</script>.
+Assume <script type="math/tex">T(v) = \lambda_T v</script>.</p>
+<p>So for
+any <script type="math/tex">T \in ℰ</script>, <script type="math/tex">\mathcal{M}(T) = \lambda_T I</script> which is
+a diagonal matrix.</p>
+<p>Now assume when <script type="math/tex">\dim V < m</script> it holds, and now we need to prove
+the case for <script type="math/tex">\dim V = m</script>.</p>
+<p>If for every <script type="math/tex">T \in ℰ</script>, it only has <script type="math/tex">1</script> eigenvalue, then since
+<script type="math/tex">T</script> is diagonalizable, it's actually a multiple of the identity
+operator, i.e. <script type="math/tex">T = \lambda I</script>. Then pick any basis of <script type="math/tex">V</script>,
+<script type="math/tex">v_1, \cdots, v_m</script>, <script type="math/tex">\mathcal{M}(T)</script> under this basis is a diagonal
+matrix.</p>
+<p>Then assume at least there is one operator <script type="math/tex">T \in ℰ</script> which has more than
+<script type="math/tex">1</script> eigenvalues, say <script type="math/tex">\lambda_1, \cdots, \lambda_p, p > 1</script>.
+From 5.55 conditions equivalent to diagonalizability, we have</p>
+<p>
+<script type="math/tex; mode=display"> 
+V = E(\lambda_1,T) \oplus \cdots \oplus E(\lambda_p,T)
+</script>
+</p>
+<p>Let <script type="math/tex">U = E(\lambda_1,T)</script> and
+<script type="math/tex">W = E(\lambda_2,T) \oplus \cdots \oplus E(\lambda_p,T)</script>.</p>
+<p>So <script type="math/tex">V = U \oplus W</script>. From
+"5.75 eigenspace is invariant under commuting operator", we know,
+for any <script type="math/tex">S \in ℰ</script>, <script type="math/tex">U</script> and <script type="math/tex">W</script> are invariant under <script type="math/tex">S</script>.</p>
+<p>Then we can consider <script type="math/tex">S|_U</script>, which is well defined.
+Also, given any <script type="math/tex">S, S' \in ℰ</script>, <script type="math/tex">S|_U, S'|_U</script> commute.
+Next, use
+"5.65 restriction of diagonalizable operator to invariant subspace",
+we know <script type="math/tex">S|_U</script> is diagonalizable for all <script type="math/tex">S \in ℰ</script>.
+Furthermore, since <script type="math/tex">U = E(\lambda_1,T)</script> and
+<script type="math/tex">\dim E(\lambda_i,T) > 0, i > 1</script>,
+so <script type="math/tex">\dim U < m</script>. Then we can apply
+the induction to find a basis of <script type="math/tex">U</script>, <script type="math/tex">u_1, \cdots, u_r</script> such that
+for any <script type="math/tex">S \in ℰ</script>, <script type="math/tex">\mathcal{M}(S|_U)</script> is diagonal under this basis.</p>
+<p>Then use "5.55 conditions equivalent to diagonalizability",
+<script type="math/tex">u_1, \cdots, u_r</script> are eigenvectors of <script type="math/tex">S|_U</script> for all <script type="math/tex">S \in ℰ</script>.</p>
+<p>
+<script type="math/tex">W</script> is a little bit different.
+Note, <script type="math/tex">W = E(\lambda_2,T) \oplus \cdots \oplus E(\lambda_p,T)</script>,
+and each <script type="math/tex">E(\lambda_i,T)</script> is invariant under all <script type="math/tex">S \in ℰ</script>,
+so <script type="math/tex">W</script> is invariant under <script type="math/tex">S \in ℰ</script>.
+Then use 5.65 again, <script type="math/tex">S|_W</script> is diagonalizable.
+Furthermore, <script type="math/tex">\dim U > 0</script> and <script type="math/tex">V = U \oplus W</script>, so <script type="math/tex">\dim W < m</script>.
+So, similarly, we can find a basis of <script type="math/tex">W</script>, <script type="math/tex">w_1, \cdots, w_s</script>, such that
+<script type="math/tex">w_1, \cdots, w_s</script> are eigenvectors of <script type="math/tex">S|_W</script> for all <script type="math/tex">S \in ℰ</script>.</p>
+<p>Combine them together, <script type="math/tex">u_1, \cdots, u_r, w_1, \cdots, w_s</script> are
+a basis of <script type="math/tex">V</script> since <script type="math/tex">V = U \oplus W</script>, and they are all eigenvectors
+for all <script type="math/tex">S \in ℰ</script>. Then all <script type="math/tex">\mathcal{M}(S), S \in ℰ</script> are
+diagonal matrices under this basis.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e3">5E.3</h3>
+<p>Suppose <script type="math/tex">𝑆, 𝑇 ∈ ℒ(𝑉)</script> are such that <script type="math/tex">𝑆𝑇 = 𝑇𝑆</script>. Suppose <script type="math/tex">𝑝 ∈ 𝒫(𝐅)</script>.</p>
+<p>(a) Prove that <script type="math/tex">\text{null } 𝑝(𝑆)</script> is invariant under <script type="math/tex">𝑇</script>.</p>
+<p><strong>Proof</strong>:</p>
+<p>Since <script type="math/tex">TS = ST</script>, then it's easy to use induction to see
+ <script type="math/tex">S^i T = T S^i</script> for any <script type="math/tex">i \in \mathbb{N}</script>.</p>
+<p>So if <script type="math/tex">p(S) = a_0 I + a_1 S + \cdots + a_{m} S^{m}</script>, then</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+p(S)T &= (a_0 I + a_1 S + \cdots + a_{m} S^{m})T \\
+&= a_0 I T + a_1 S T + \cdots + a_{m} S^{m} T \\
+&= T a_0 I + T a_1 S + \cdots + T a_{m} S^{m} \\
+&= T (a_0 I + a_1 S + \cdots + a_{m} S^{m}) \\
+&= T p(S)
+\end{align*} 
+</script>
+</p>
+<p>Then <script type="math/tex">p(S), T</script> commute.</p>
+<p>Now <script type="math/tex">\text{null } p(S) = E(0,p(S))</script>, then from
+"5.75 eigenspace is invariant under commuting operator"</p>
+<p>We know <script type="math/tex">\text{null } 𝑝(𝑆)</script> is invariant under <script type="math/tex">𝑇</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<p>(b) Prove that <script type="math/tex">\text{range } p(S)</script> is invariant under <script type="math/tex">𝑇</script>.</p>
+<p><strong>Proof</strong>: Assume <script type="math/tex">v \in \text{range } p(S)</script>, and <script type="math/tex">p(S)(u) = v</script>.</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+T(v) &= T(p(S)(u)) \\
+&= p(S)(T(u)) & \quad \text{part (a)}
+\end{align*} 
+</script>
+</p>
+<p>So <script type="math/tex">T(v) \in \text{range } p(S)</script>.
+So <script type="math/tex">\text{range } p(S)</script> is invariant under <script type="math/tex">𝑇</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e4">5E.4</h3>
+<p>Prove or give a counterexample: If <script type="math/tex">𝐴</script> is a diagonal matrix and <script type="math/tex">𝐵</script> is an
+upper-triangular matrix of the same size as <script type="math/tex">𝐴</script>, then <script type="math/tex">𝐴</script> and <script type="math/tex">𝐵</script> 
+commute.</p>
+<p><strong>Proof</strong>:</p>
+<p>Let</p>
+<p>
+<script type="math/tex; mode=display"> 
+A =
+\begin{bmatrix}
+1 & 0 \\
+0 & 2 \\
+\end{bmatrix}
+,
+B =
+\begin{bmatrix}
+4 & 5 \\
+0 & 6 \\
+\end{bmatrix}
+</script>
+</p>
+<p>Then</p>
+<p>
+<script type="math/tex; mode=display"> 
+AB =
+\begin{bmatrix}
+4 & 5 \\
+0 & 12 \\
+\end{bmatrix}
+,
+BA =
+\begin{bmatrix}
+4 & 10 \\
+0 & 12 \\
+\end{bmatrix}
+</script>
+</p>
+<p>So <script type="math/tex">AB \neq BA</script>.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e5">5E.5</h3>
+<p>Prove that a pair of operators on a finite-dimensional vector space commute
+if and only if their dual operators commute.</p>
+<p><strong>Proof</strong>:</p>
+<p>Method 1:</p>
+<p>Let <script type="math/tex">T', S' \in L(V'), \varphi \in V'</script>, if <script type="math/tex">ST = TS</script>
+</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+T'S'(\varphi)
+&=T' (\varphi \circ S) \\
+&= (\varphi \circ S) \circ T \\
+&= \varphi \circ (S \circ T) \\
+&= \varphi \circ (T \circ S) \\
+&= (\varphi \circ T) \circ S \\
+&= S' (\varphi \circ T) \\
+&= S'T'(\varphi) \\
+\end{align*} 
+</script>
+</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+(TS)'
+&= S'T' \\
+&= T'S' \\
+&= (ST)' \\
+\end{align*} 
+</script>
+</p>
+<p>So <script type="math/tex">(ST - TS)' = 0</script>, for exercise 3F.16, which states
+<script type="math/tex">T' = 0 \Leftrightarrow T = 0</script>, we know, <script type="math/tex">ST = TS</script>
+</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<p>Method 2:</p>
+<p>Let <script type="math/tex">T, S \in L(V)</script>, <script type="math/tex">T', S' \in L(V')</script> are their dual operators.</p>
+<p>Let <script type="math/tex">v_1, \cdots, v_m</script> be a basis of <script type="math/tex">V</script>, and
+<script type="math/tex">\varphi_1, \cdots, \varphi_m</script> be their dual basis of <script type="math/tex">V'</script>.</p>
+<p>Furthur assume under <script type="math/tex">v_1, \cdots, v_m</script>,
+the matrices of <script type="math/tex">T, S</script> are
+<script type="math/tex">A = \mathcal{M}(T), B = \mathcal{M}(S)</script>.
+And under <script type="math/tex">\varphi_1, \cdots, \varphi_m</script>, the matrices of <script type="math/tex">T', S'</script> are
+<script type="math/tex">\mathcal{M}(T'), \mathcal{M}(S')</script>.</p>
+<p>Then from
+"3.132 matrix of 𝑇′ is transpose of matrix of 𝑇", we know
+<script type="math/tex">A^t = \mathcal{M}(T'), B^t = \mathcal{M}(S')</script>
+</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+(AB) &= ((AB)^t)^t \\
+&= (B^t A^t) ^t \\
+(BA) &= ((BA)^t)^t \\
+&= (A^t B^t) ^t \\
+\end{align*} 
+</script>
+</p>
+<p>So</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+TS &= ST \\
+& \Leftrightarrow & \text{5.74 commuting operators correspond to commuting matrices}\\
+AB &= BA \\
+& \Leftrightarrow \\
+(B^t A^t) ^t &= (A^t B^t) ^t \\
+& \Leftrightarrow \\
+B^t A^t &= A^t B^t \\
+& \Leftrightarrow  & \text{5.74 commuting operators correspond to commuting matrices} \\
+S' T' &= T' S'
+\end{align*} 
+</script>
+</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e6">5E.6</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is a finite-dimensional complex vector space and
+<script type="math/tex">𝑆, 𝑇 ∈ ℒ(𝑉)</script> commute. Prove that there exist <script type="math/tex">𝛼, 𝜆 ∈ 𝐂</script> such that</p>
+<p>
+<script type="math/tex; mode=display"> 
+\text{range } (S-\alpha I) + \text{range } (T - \lambda I)
+\neq V.
+</script>
+</p>
+<p><strong>Proof</strong>:</p>
+<p>We consider a simple case where <script type="math/tex">S, T</script> are commute and
+<script type="math/tex">\text{null } S \cap \text{null } T \neq \{0\}</script>.</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+\text{dim range } T + \text{range } S
+&= \text{dim range } T + \text{dim range } S -
+\dim \text{range } T \cap \text{range } S \\
+&= \dim V + \dim V -
+(\text{dim null } T + \text{dim null } S +
+\dim \text{range } T \cap \text{range } S)
+\end{align*} 
+</script>
+Using "5.80 commuting operators are simultaneously upper triangularizable"</p>
+<h3 id="5e7">5E.7</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is a complex vector space, <script type="math/tex">𝑆 ∈ ℒ(𝑉)</script> is diagonalizable, and
+<script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> commutes with <script type="math/tex">𝑆</script>. Prove that there is a basis of <script type="math/tex">𝑉</script> such that <script type="math/tex">𝑆</script> has
+a diagonal matrix with respect to this basis and <script type="math/tex">𝑇</script> has an upper-triangular
+matrix with respect to this basis.</p>
+<p><strong>Proof</strong>:</p>
+<p>Let <script type="math/tex">n = \dim V</script>.
+We use induction on <script type="math/tex">n</script>.</p>
+<p>When <script type="math/tex">n = 1</script>, pick any vector <script type="math/tex">v_1</script>, then it is a basis of <script type="math/tex">V</script>.
+And it's also an eigenvector of both <script type="math/tex">S</script> and <script type="math/tex">T</script>. So this conclusion holds.</p>
+<p>Assume the conclusion holds when <script type="math/tex">n < k</script>, we want to show when <script type="math/tex">n = k</script> it also holds.
+Since <script type="math/tex">S</script> is diagonalizable, then from "5.55 conditions equivalent to diagonalizability",
+we know</p>
+<p>
+<script type="math/tex; mode=display"> 
+V = E(\lambda_1,S)  \oplus \cdots \oplus E(\lambda_m,S) 
+</script>
+</p>
+<p>If <script type="math/tex">\dim E(\lambda_1,S) = n</script>, then it means given any basis <script type="math/tex">v_1, \cdots, v_n</script>, the matrix of <script type="math/tex">S</script> w.r.t this
+basis if diagonal.</p>
+<p>Using "5.44 necessary and sufficient condition to have an upper-triangular matrix", we know there is a basis
+<script type="math/tex">v_1, \cdots, v_n</script>, such that under this basis <script type="math/tex">𝑇</script> has an upper-triangular matrix.
+So this is the basis we need.</p>
+<p>If <script type="math/tex">\dim E(\lambda_1,S) < n</script>, let <script type="math/tex">U = E(\lambda_1,S), W = E(\lambda_2,S)  \oplus \cdots \oplus E(\lambda_m,S)</script>.
+Then <script type="math/tex">V = U \oplus W</script>.</p>
+<p>Using "5.75 eigenspace is invariant under commuting operator", we know
+<script type="math/tex">U, W</script> are invariant under <script type="math/tex">T</script>.
+Then we can restrict <script type="math/tex">S, T</script> on <script type="math/tex">U, W</script> and use induction.</p>
+<p>Since <script type="math/tex">S|_U, T|_U</script> commutes and <script type="math/tex">S|_U</script> is diagonalizable, then we can find
+<script type="math/tex">u_1, \cdots, u_p</script> such that <script type="math/tex">𝑆|_U</script> has
+a diagonal matrix with respect to this basis and <script type="math/tex">𝑇|_U</script> has an upper-triangular
+matrix with respect to this basis.</p>
+<p>Similarly, Since <script type="math/tex">S|_W, T|_W</script> commutes and <script type="math/tex">S|_W</script> is diagonalizable, then we can find
+<script type="math/tex">w_1, \cdots, w_q</script> such that <script type="math/tex">𝑆|_W</script> has
+a diagonal matrix with respect to this basis and <script type="math/tex">𝑇|_W</script> has an upper-triangular
+matrix with respect to this basis.</p>
+<p>Combine <script type="math/tex">u_1, \cdots, u_p, w_1, \cdots, w_q</script> together we get a basis of <script type="math/tex">V</script>.
+Note <script type="math/tex">u_i, w_j</script> are all eigenvectors of <script type="math/tex">S</script>, so <script type="math/tex">\mathcal{M}(S)</script> is diagonal under this basis.</p>
+<p>Also note <script type="math/tex">\text{span}(u_1, \cdots, u_i)</script> is invariant under <script type="math/tex">T</script>,
+<script type="math/tex">\text{span}(u_1, \cdots, u_p, w_1, \cdots, w_j)</script> is also invariant under <script type="math/tex">T</script>.
+So from "5.39 conditions for upper-triangular matrix", <script type="math/tex">\mathcal{M}(T)</script> is upper triangular.</p>
+<p>Then we finish the induction.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e8">5E.8</h3>
+<p>Suppose <script type="math/tex">𝑚 = 3</script> in Example 5.72 and <script type="math/tex">𝐷_𝑥, 𝐷_𝑦</script> are the commuting partial
+differentiation operators on <script type="math/tex">𝒫_3(𝐑^2)</script> from that example. Find a basis of
+<script type="math/tex">𝒫_3(𝐑^2)</script> with respect to which <script type="math/tex">𝐷_𝑥</script> and <script type="math/tex">𝐷_𝑦</script> each have an upper-triangular
+matrix.</p>
+<p><strong>Proof</strong>:</p>
+<p>Consider the following basis of <script type="math/tex">𝒫_3(𝐑^2)</script>:</p>
+<p>
+<script type="math/tex; mode=display"> 
+1, x, y, x^2, xy, y^2, x^3, x^2 y, x y^2, y^3
+</script>
+</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+D_x(1) &= 0 \in \text{span}(1) \\
+D_x(x) &= 1 \in \text{span}(1, x) \\
+D_x(y) &= 0 \in \text{span}(1, x, y) \\
+D_x(x^2) &= 2x \in \text{span}(1, x, y, x^2) \\
+D_x(xy) &= y \in \text{span}(1, x, y, x^2, xy) \\
+D_x(y^2) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2) \\
+D_x(x^3) &= 3x^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3) \\
+D_x(x^2y) &= 2xy \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y) \\
+D_x(x y^2) &= y^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2) \\
+D_x(y^3) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2, y^3) \\
+\end{align*}
+</script>
+</p>
+<p>Also we have</p>
+<p>
+<script type="math/tex; mode=display"> 
+\begin{align*}
+D_y(1) &= 0 \in \text{span}(1) \\
+D_y(x) &= 0 \in \text{span}(1, x) \\
+D_y(y) &= 1 \in \text{span}(1, x, y) \\
+D_y(x^2) &= 0 \in \text{span}(1, x, y, x^2) \\
+D_y(xy) &= x \in \text{span}(1, x, y, x^2, xy) \\
+D_y(y^2) &= 2y \in \text{span}(1, x, y, x^2, xy, y^2) \\
+D_y(x^3) &= 0 \in \text{span}(1, x, y, x^2, xy, y^2, x^3) \\
+D_y(x^2y) &= x^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y) \\
+D_y(x y^2) &= 2xy \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2) \\
+D_y(y^3) &= 3y^2 \in \text{span}(1, x, y, x^2, xy, y^2, x^3, x^2y, x y^2, y^3) \\
+\end{align*}
+</script>
+</p>
+<p>Based on "5.39 conditions for upper-triangular matrix", both <script type="math/tex">\mathcal{M}(D_x)</script> and <script type="math/tex">\mathcal{M}(D_y)</script>
+are upper triangular.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e9">5E.9</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is a finite-dimensional nonzero complex vector space. Suppose
+that <script type="math/tex">ℰ ⊆ ℒ(𝑉)</script> is such that <script type="math/tex">𝑆</script> and <script type="math/tex">𝑇</script> commute for all <script type="math/tex">𝑆, 𝑇 ∈ ℰ</script>.</p>
+<p>(a) Prove that there is a vector in <script type="math/tex">𝑉</script> that is an eigenvector for every element
+of <script type="math/tex">ℰ</script>.</p>
+<p><strong>Proof</strong>:</p>
+<p>We use induction on <script type="math/tex">n = \dim V</script>.</p>
+<p>If <script type="math/tex">n = 1</script>, then given any nonzero <script type="math/tex">v \in V</script>, for any <script type="math/tex">S \in ℒ(V)</script>,
+<script type="math/tex">v</script> is an eigenvector of <script type="math/tex">S</script>. So the statement holds.</p>
+<p>Assume the statement holds for all <script type="math/tex">n < k</script>.
+Now assume <script type="math/tex">n = k</script>.
+Since <script type="math/tex">V</script> is a finite-dimensional nonzero complex vector space,
+for any <script type="math/tex">S \in ℰ</script>, it has at least one eigenvalue <script type="math/tex">\lambda_S</script>.</p>
+<p>If for all <script type="math/tex">S \in ℰ</script>, <script type="math/tex">E(\lambda_S,S) = V</script>, then we can pick
+any nonzero <script type="math/tex">v \in V</script>. We have <script type="math/tex">v \in V = E(\lambda_S,S)</script>.
+So <script type="math/tex">v</script> is eigenvector of <script type="math/tex">S</script>.</p>
+<p>If not, we can find <script type="math/tex">S</script> such that
+<script type="math/tex">\dim E(\lambda_S,S) < \dim V = k</script>.
+Use "5.75 eigenspace is invariant under commuting operator",
+we know for any <script type="math/tex">T \in ℰ</script>, <script type="math/tex">E(\lambda_S,S)</script> is invariant
+under <script type="math/tex">T</script>. Let <script type="math/tex">U = E(\lambda_S,S)</script>, we can consider
+<script type="math/tex">T|_U</script>. Note <script type="math/tex">U \neq \{0\}</script>.
+Since <script type="math/tex">T, R</script> commute, so does <script type="math/tex">R|_U, T|_U</script>.
+Then we can apply the induction.
+We can find a vector <script type="math/tex">v \in U</script>
+which is an eigenvector for every <script type="math/tex">T|_U</script>, then it's also
+an eigenvector of <script type="math/tex">T</script>. So the statement also holds for
+<script type="math/tex">n = k</script>. We completed the induction.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<p>(b) Prove that there is a basis of <script type="math/tex">𝑉</script> with respect to which
+every element of <script type="math/tex">ℰ</script> has an upper-triangular matrix.</p>
+<p><strong>Proof</strong>:</p>
+<p>We use induction on <script type="math/tex">n = \dim V</script> again.</p>
+<p>When <script type="math/tex">n = 1</script>, the matrix of every element of <script type="math/tex">ℰ</script> is a 1 by 1
+matrix, so it's an upper-triangular matrix.</p>
+<p>Assume when <script type="math/tex">n < k</script> the statement holds.
+Now assume <script type="math/tex">n = k</script>. The rest of the proof follows exactly
+the same steps of the proof of
+"5.80 commuting operators are simultaneously upper 
+triangularizable" where when <script type="math/tex">ℰ</script> has only two elements.</p>
+<p>Here are the details:</p>
+<p>Using part (a), we can find <script type="math/tex">v_1</script>, which is an eigenvector
+of every element of <script type="math/tex">ℰ</script>.</p>
+<p>So we can find <script type="math/tex">W</script> such that</p>
+<p>
+<script type="math/tex; mode=display"> 
+V = \text{span}(𝑣_1) \oplus W
+</script>
+</p>
+<p>Define a linear map <script type="math/tex">𝑃 ∶ 𝑉 → 𝑊</script> by</p>
+<p>
+<script type="math/tex; mode=display"> 
+𝑃(𝑎 𝑣_1 + 𝑤) = 𝑤
+</script>
+</p>
+<p>We define </p>
+<p>
+<script type="math/tex; mode=display"> 
+\hat{ℰ} = \{\hat{S} | \hat{S} = P \circ S|_W \text{ for some } S \in ℰ\}
+</script>
+</p>
+<p>Consider <script type="math/tex">\hat{ℰ} \subseteq L(W)</script> that <script type="math/tex">\hat{S}</script> is well 
+defined because <script type="math/tex">\hat{S}(w) = P(S(w)) \in W</script>.</p>
+<p>Furthermore, we shall see if <script type="math/tex">\hat{S}, \hat{T} \in \hat{ℰ}</script>,
+then they commute.</p>
+<p>Let <script type="math/tex">T(w) = a v_1 + w_0, w_0 \in W</script>, so
+<script type="math/tex">P(T(w)) = w_0 = T(w) - a v_1</script>.</p>
+<p>Also , since <script type="math/tex">v_1</script> is an eigenvector
+of <script type="math/tex">S</script>, then there exists <script type="math/tex">b</script> such that
+<script type="math/tex">S(v_1) = b v_1</script>. Then we can have the
+following:</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+\hat{S} \hat{T} (w)
+&= \hat{S} P(T(w)) \\
+&= \hat{S} (T(w) - a v_1) \\
+&= PS(T(w) - a v_1) \\
+&= P(S(T(w))) - aPS(v_1) \\
+&= P(S(T(w))) - abP(v_1) \\
+&= P(S(T(w))) \\
+\end{align*} 
+</script>
+</p>
+<p>Similarly,</p>
+<p>
+<script type="math/tex; mode=display"> 
+\hat{T} \hat{S} (w) = P(T(S(w)))
+</script>
+</p>
+<p>Since <script type="math/tex">TS = ST</script> then <script type="math/tex">P(S(T(w))) = P(T(S(w)))</script> 
+So <script type="math/tex">\hat{S}, \hat{T}</script> commute.</p>
+<p>Furthermore, since <script type="math/tex">V = \text{span}(𝑣_1) \oplus W</script>, we have <script type="math/tex">\dim W = k - 1</script>.
+So we can use the induction and find a basis
+<script type="math/tex">v_2, \cdots, v_n</script> of <script type="math/tex">W</script> such that for any
+<script type="math/tex">\hat{S} \in \hat{ℰ}</script>, <script type="math/tex">\mathcal{M}(\hat{S})</script> is
+upper triangular under this basis.</p>
+<p>Then from "5.39 conditions for upper-triangular matrix",
+we know <script type="math/tex">\hat{S}(v_p) \in \text{span}(𝑣_2, \cdots, 𝑣_p)</script>
+for each <script type="math/tex">p = 2, \dots, k</script>.</p>
+<p>Also note, again since <script type="math/tex">V = \text{span}(𝑣_1) \oplus W</script>,
+<script type="math/tex">v_1, \cdots, v_k</script> is a basis of <script type="math/tex">V</script>.</p>
+<p>We just need to prove for any <script type="math/tex">S \in ℰ</script>, <script type="math/tex">\mathcal{M}(S)</script> is
+upper triangular under this basis.</p>
+<p>First, since <script type="math/tex">v_1</script> is an eigenvector of <script type="math/tex">S</script>,
+<script type="math/tex">S(v_1) = a_1 v_1 \in \text{span}(𝑣_1)</script>
+</p>
+<p>Next,</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+S(v_2) &= a_2 v_1 + P(S(v_2)) \\
+&=a_2 v_1 + \hat{S}(v_2)
+\end{align*} 
+</script>
+</p>
+<p>Since <script type="math/tex">a_2 v_1 \in \text{span}(𝑣_1), \hat{S}(v_2) \in \text{span}(𝑣_2)</script>, we have <script type="math/tex">S(v_2) \in \text{span}(𝑣_1, 𝑣_2)</script>.</p>
+<p>Furthermore, for <script type="math/tex">p > 2</script>,</p>
+<p>
+<script type="math/tex; mode=display">
+\begin{align*}
+S(v_p) &= a_p v_1 + P(S(v_p)) \\
+&=a_p v_1 + \hat{S}(v_p) \\
+&\in \text{span}(𝑣_1, \cdots, 𝑣_p)
+\end{align*} 
+</script>
+</p>
+<p>Then use "5.39 conditions for upper-triangular matrix" again,
+we know <script type="math/tex">\mathcal{M}(S)</script> is
+upper triangular under <script type="math/tex">v_1, \cdots, v_k</script>.
+This completes the induction.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5e10">5E.10</h3>
+<p>Give an example of two commuting operators <script type="math/tex">𝑆, 𝑇</script> on a finite-dimensional
+real vector space such that <script type="math/tex">𝑆 + 𝑇</script> has a eigenvalue that does not equal an
+eigenvalue of <script type="math/tex">𝑆</script> plus an eigenvalue of <script type="math/tex">𝑇</script> and <script type="math/tex">𝑆𝑇</script> has a eigenvalue that does
+not equal an eigenvalue of <script type="math/tex">𝑆</script> times an eigenvalue of <script type="math/tex">𝑇</script>.</p>
+<p><strong>Proof</strong>:</p>
+<p>We consider <script type="math/tex">V = \mathbb{R}^2</script>.
+Let <script type="math/tex">S</script> be the rotation counterclockwise
+by <script type="math/tex">135^\circ</script> and <script type="math/tex">T</script> be
+the rotation counterclockwise by
+<script type="math/tex">225^\circ</script>.</p>
+<p>First <script type="math/tex">S, T</script> commute because
+<script type="math/tex">ST = TS = I</script>, i.e. rotates <script type="math/tex">360^\circ</script>.</p>
+<p>Next for any <script type="math/tex">v \neq 0</script>, <script type="math/tex">S(v)</script> is <script type="math/tex">v</script>
+rotating
+counterclockwise by <script type="math/tex">135^\circ</script>, so
+<script type="math/tex">S(v) \neq kv</script> for any <script type="math/tex">k \in \mathbb{R}</script>.
+So <script type="math/tex">S</script> does not have any eigenvalue.</p>
+<p>Similar for <script type="math/tex">T</script>, which does not
+have any eigenvalue.</p>
+<p>However, <script type="math/tex">S+T = -\sqrt[]{2}I</script>, so
+<script type="math/tex">-\sqrt[]{2}</script> is an eigenvalue.</p>
+<p>
+<script type="math/tex">ST = I</script>, so <script type="math/tex">1</script> is an eigenvalue.</p>
 <p>
 <script type="math/tex">\square</script>
 </p>
