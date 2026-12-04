@@ -290,6 +290,8 @@
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#5d14">5D.14</a>
     </li>
+    <li class="toctree-l3"><a class="reference internal" href="#5d15">5D.15</a>
+    </li>
     <li class="toctree-l3"><a class="reference internal" href="#5d16">5D.16</a>
     </li>
     <li class="toctree-l3"><a class="reference internal" href="#5d17">5D.17</a>
@@ -419,13 +421,13 @@ U = \cap_i U_i
 subspace of <script type="math/tex">𝑉</script> that is invariant under every operator on <script type="math/tex">𝑉</script> , then
 <script type="math/tex">𝑈 = \{0\}</script> or <script type="math/tex">𝑈 = 𝑉</script>.</p>
 <p><strong>Proof</strong>:</p>
-<p>The statement is correct. We prove by contradition.</p>
+<p>The statement is correct. We prove by contradiction.</p>
 <p>Assume <script type="math/tex">U</script> is a subspace and <script type="math/tex">U \neq \{0\}</script> and <script type="math/tex">U \neq V</script>.</p>
 <p>Let <script type="math/tex">u_1, \cdots, u_m</script> be a basis of <script type="math/tex">U</script> and we can extends it to a basis
 of <script type="math/tex">V</script> by adding <script type="math/tex">v_1, \cdots, v_n</script>.</p>
 <p>Define <script type="math/tex">T</script> such that <script type="math/tex">T(u_i) = v_1, T(v_j) = v_1</script>.
 So <script type="math/tex">T</script> is an operator.</p>
-<p>Then <script type="math/tex">U</script> is not an invariant under <script type="math/tex">T</script>. We reach a contradition.</p>
+<p>Then <script type="math/tex">U</script> is not an invariant under <script type="math/tex">T</script>. We reach a contradiction.</p>
 <p>
 <script type="math/tex">\square</script>
 </p>
@@ -992,7 +994,7 @@ T_C(u-iv) &= T(u) - iT(v) \\
 </p>
 <p>has no eigenvalues.</p>
 <p><strong>Proof</strong>:</p>
-<p>We use contradition.</p>
+<p>We use contradiction.</p>
 <p>Assume <script type="math/tex">\lambda</script> is an eigenvalue and <script type="math/tex">(𝑧_1, 𝑧_2, … )</script> is an eigenvector
 So we can find <script type="math/tex">z_m \neq 0</script>.</p>
 <p>Also</p>
@@ -1007,9 +1009,9 @@ So we can find <script type="math/tex">z_m \neq 0</script>.</p>
 \end{align*} 
 </script>
 </p>
-<p>If <script type="math/tex">\lambda = 0</script>, then <script type="math/tex">\lambda z_{m+1} = 0 \neq z_m</script>, so we have contradition.</p>
+<p>If <script type="math/tex">\lambda = 0</script>, then <script type="math/tex">\lambda z_{m+1} = 0 \neq z_m</script>, so we have contradiction.</p>
 <p>If <script type="math/tex">\lambda \neq 0</script>, then since <script type="math/tex">\lambda z_1 = 0</script>, we have <script type="math/tex">z_1 = 0</script>,
-similarly, <script type="math/tex">z_2 = \cdots = z_m = 0</script>, we reach a contradition.</p>
+similarly, <script type="math/tex">z_2 = \cdots = z_m = 0</script>, we reach a contradiction.</p>
 <p>So <script type="math/tex">T</script> has no eigenvalues.</p>
 <p>
 <script type="math/tex">\square</script>
@@ -1184,7 +1186,7 @@ T(u+w) &= \lambda_3 (u + w) \\
 </p>
 <p>If <script type="math/tex">\lambda_1 \neq \lambda_2</script>, then <script type="math/tex">u</script> and <script type="math/tex">w</script> is independent, so
 <script type="math/tex">\lambda_3 - \lambda_1 = \lambda_3 - \lambda_2 = 0</script>.</p>
-<p>Then <script type="math/tex">\lambda_1 = \lambda_2 = \lambda_3</script>, we have an contradition.</p>
+<p>Then <script type="math/tex">\lambda_1 = \lambda_2 = \lambda_3</script>, we have an contradiction.</p>
 <p>So <script type="math/tex">\lambda_1 = \lambda_2</script>.</p>
 <p>
 <script type="math/tex">\square</script>
@@ -1235,7 +1237,7 @@ So <script type="math/tex">v_1</script> is an eigenvector.</p>
 Prove that <script type="math/tex">𝑇</script> has at most <script type="math/tex">1 + \text{dim range } T</script>
 distinct eigenvalues.</p>
 <p><strong>Proof</strong>:</p>
-<p>We prove by contradition.
+<p>We prove by contradiction.
 Assume there are more than <script type="math/tex">1 + \text{dim range } T</script>, then
 there are a least <script type="math/tex">1 + \text{dim range } T</script> nonzero eigenvalues.</p>
 <p>Let <script type="math/tex">m = \text{dim range } T</script>, we can find <script type="math/tex">m+1</script> eigenvectors with
@@ -1254,7 +1256,7 @@ v_1, &\cdots , v_{m+1} \in \text{range } T
 \end{align*} 
 </script>
 </p>
-<p>So we reached an contradition.</p>
+<p>So we reached an contradiction.</p>
 <p>
 <script type="math/tex">\square</script>
 </p>
@@ -1277,7 +1279,7 @@ Then we can find <script type="math/tex">x</script> such that <script type="math
 <p>Suppose <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> and <script type="math/tex">(𝑇 − 2𝐼)(𝑇 − 3𝐼)(𝑇 − 4𝐼) = 0</script>. Suppose 𝜆 is an
 eigenvalue of <script type="math/tex">𝑇</script>. Prove that 𝜆 = 2 or 𝜆 = 3 or 𝜆 = 4.</p>
 <p><strong>Proof</strong>:</p>
-<p>We prove by contradition.
+<p>We prove by contradiction.
 Assume <script type="math/tex">k</script> is an eigenvalue of <script type="math/tex">𝑇</script>, where <script type="math/tex">k \neq 2, 3, 4</script>.
 If <script type="math/tex">v \neq 0</script> is an eigenvector and <script type="math/tex">T(v) = k v</script>, then</p>
 <p>
@@ -1912,7 +1914,7 @@ Then <script type="math/tex">T|_U</script> is an operator on <script type="math/
 eigenvector of <script type="math/tex">u \neq 0</script> such that <script type="math/tex">T|_U(u) = \lambda u</script>.</p>
 <p>But since <script type="math/tex">u \in U</script>, then we also have <script type="math/tex">T(u) = T|_U(u) = \lambda u</script>.
 This means <script type="math/tex">T</script> has an eigenvalue <script type="math/tex">\lambda</script> and an eigenvector of <script type="math/tex">u \neq 0</script>.</p>
-<p>Then we reached an contradition. So if <script type="math/tex">U \neq \{0\}</script>, then <script type="math/tex">U</script> is infinite-dimensional.</p>
+<p>Then we reached an contradiction. So if <script type="math/tex">U \neq \{0\}</script>, then <script type="math/tex">U</script> is infinite-dimensional.</p>
 <p>
 <script type="math/tex">\square</script>
 </p>
@@ -3805,7 +3807,7 @@ To conclude <script type="math/tex">𝑇</script> is diagonalizable.</p>
 <h3 id="5d6">5D.6</h3>
 <p>Suppose <script type="math/tex">𝑇 ∈ ℒ(𝐅^5)</script> and <script type="math/tex">\dim 𝐸(8, 𝑇) = 4</script>. Prove that <script type="math/tex">𝑇 − 2𝐼</script> or 
 <script type="math/tex">𝑇 − 6𝐼</script> is invertible.</p>
-<p><strong>Proof</strong>: We prove by contradition.</p>
+<p><strong>Proof</strong>: We prove by contradiction.</p>
 <p>Assume <script type="math/tex">𝑇 − 2𝐼</script> and <script type="math/tex">𝑇 − 6𝐼</script> are all non-invertible. Then
 <script type="math/tex">\text{null } T-2I \neq \{0\}</script> and <script type="math/tex">\text{null } T-6I \neq \{0\}</script>.</p>
 <p>Then <script type="math/tex">\dim E(2,T) \geq 1</script> and <script type="math/tex">\dim E(6,T) \geq 1</script>.</p>
@@ -4017,6 +4019,85 @@ not diagonalizable.</p>
 Then the minimal polynomial of <script type="math/tex">T</script> is <script type="math/tex">p(z) = z^2</script>.
 So it's not diagonalizable.</p>
 <p>On the other hand, <script type="math/tex">T^2 = 0</script>, so it's diagonalizable.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<p>(b) Suppose <script type="math/tex">𝐅 = 𝐂</script>, <script type="math/tex">𝑘</script> is a positive integer, and <script type="math/tex">𝑇 ∈ ℒ(𝑉)</script> is invertible.
+Prove that <script type="math/tex">𝑇</script> is diagonalizable if and only if <script type="math/tex">𝑇^𝑘</script> is diagonalizable.</p>
+<p><strong>Proof</strong>:</p>
+<p>Let the minimal polynomials of <script type="math/tex">T, T^k</script> be <script type="math/tex">p</script> and <script type="math/tex">q</script> respectively.
+Since <script type="math/tex">T</script> is invertible, so is <script type="math/tex">T^k</script>. Then <script type="math/tex">p, q</script>'s roots are not zero.</p>
+<p>
+<script type="math/tex">\Rightarrow</script>
+</p>
+<p>If <script type="math/tex">𝑇</script> is diagonalizable, then from
+"5.55 conditions equivalent to diagonalizability", we know
+<script type="math/tex">𝑉</script> has a basis consisting of eigenvectors of <script type="math/tex">𝑇</script>, say <script type="math/tex">v_1, \cdots, v_m</script>.
+and <script type="math/tex">T(v_i) = \lambda_i v_i</script>.</p>
+<p>Then <script type="math/tex">T^k(v_i) = \lambda_i^k v_i</script>. That means <script type="math/tex">v_i</script> is also an eigenvector of <script type="math/tex">T^k</script>.</p>
+<p>Then again use "5.55 conditions equivalent to diagonalizability", we know
+<script type="math/tex">T^k</script> is diagonalizable. </p>
+<p>
+<script type="math/tex">\Leftarrow</script>
+</p>
+<p>If <script type="math/tex">𝑇^𝑘</script> is diagonalizable, then <script type="math/tex">q = (z-\lambda_1) \cdots (z-\lambda_m)</script>, where
+<script type="math/tex">\lambda_1, \cdots, \lambda_m</script> are distinct non-zero complex numbers.</p>
+<p>Then <script type="math/tex">q(T^k) = (T^k-\lambda_1) \cdots (T^k-\lambda_m) = 0</script>, so <script type="math/tex">q(z^k)</script> is a multiple of <script type="math/tex">p(z)</script>.</p>
+<p>First note <script type="math/tex">z^k - \lambda_i = 0</script> has <script type="math/tex">k</script> distinct zeros, i.e.
+<script type="math/tex">(\lambda_i)^{1/k} e^{2 \pi i j / k}, j = 0, \cdots, k-1</script>.</p>
+<p>Then note, if <script type="math/tex">z_i^k = \lambda_i, z_j^k = \lambda_j</script>, then <script type="math/tex">z_i \neq z_j</script>, since
+<script type="math/tex">\lambda_i \neq \lambda_j</script>.</p>
+<p>Then we know <script type="math/tex">q(z^k)</script> has <script type="math/tex">mk</script> different zeros. Since <script type="math/tex">q(z^k)</script> can have at most <script type="math/tex">mk</script> zeros, since
+<script type="math/tex">\deg q(z^k) = mk</script>. It means <script type="math/tex">q(z^k)</script>'s zeros are all distinct.
+So <script type="math/tex">p(z)</script>'s zeros are all distinct.</p>
+<p>Then using "5.62 necessary and sufficient condition for diagonalizability", we know
+<script type="math/tex">T</script> is also diagonalizable.</p>
+<p>
+<script type="math/tex">\square</script>
+</p>
+<h3 id="5d15">5D.15</h3>
+<p>Suppose <script type="math/tex">𝑉</script> is a finite-dimensional complex vector space,
+<script type="math/tex">𝑇 ∈ ℒ(𝑉)</script>, and <script type="math/tex">𝑝</script>
+is the minimal polynomial of <script type="math/tex">𝑇</script>. Prove that the following 
+are equivalent.</p>
+<p>(a) <script type="math/tex">𝑇</script> is diagonalizable.</p>
+<p>(b) There does not exist <script type="math/tex">𝜆 ∈ 𝐂</script> such that <script type="math/tex">𝑝</script> is a polynomial multiple of <script type="math/tex">(𝑧 − 𝜆)^2</script>.</p>
+<p>(c) <script type="math/tex">𝑝</script> and its derivative <script type="math/tex">𝑝'</script> have no zeros in common.</p>
+<p>(d) The greatest common divisor of <script type="math/tex">𝑝</script> and <script type="math/tex">𝑝'</script> is the constant polynomial <script type="math/tex">1</script>.</p>
+<p><strong>Proof</strong>:</p>
+<p>
+<script type="math/tex">(a) \Leftrightarrow (b)</script>
+</p>
+<p>Since <script type="math/tex">p</script> is over <script type="math/tex">C</script>, then from the fundamental
+theorem of algebra, we know
+<script type="math/tex">p = (𝑧 − 𝜆_1)⋯(𝑧 − 𝜆_𝑚)</script>.</p>
+<p>Then <script type="math/tex">(b)</script> is another way of saying
+<script type="math/tex">\lambda_1, \cdots, \lambda_m</script> are distinct complex
+numbers.</p>
+<p>Then use
+"5.62 necessary and sufficient condition for diagonalizability", we know <script type="math/tex">(a) \Leftrightarrow (b)</script>.</p>
+<p>
+<script type="math/tex">(b) \Leftrightarrow (c)</script>
+</p>
+<p>We have proved <script type="math/tex">(b) \Leftrightarrow (c)</script> in exercise
+4.8 which states:
+Suppose <script type="math/tex">𝑝 ∈ 𝒫(𝐂)</script> has degree <script type="math/tex">𝑚</script>. Prove that <script type="math/tex">𝑝</script> has
+<script type="math/tex">𝑚</script> distinct zeros if and
+only if <script type="math/tex">𝑝</script> and its derivative <script type="math/tex">𝑝'</script> have no zeros in
+common.</p>
+<p>
+<script type="math/tex">(c) \Leftrightarrow (d)</script>
+</p>
+<p>First we use contradiction to prove <script type="math/tex">(c) \Rightarrow (d)</script>.
+Assume the greatest common divisor of <script type="math/tex">𝑝</script> and <script type="math/tex">𝑝'</script> is <script type="math/tex">q</script> which is not a constant polynomial, then
+<script type="math/tex">\deg q > 0</script>. Since <script type="math/tex">q</script> is over <script type="math/tex">C</script>, from the fundamental theorem of algebra, <script type="math/tex">q</script> has a zero <script type="math/tex">\lambda</script>.
+So <script type="math/tex">(x-\lambda)</script> is a divisor of <script type="math/tex">q</script>.
+Since <script type="math/tex">p</script> and <script type="math/tex">p'</script> are both multiple of <script type="math/tex">q</script>, <script type="math/tex">\lambda</script> is a common zero of them.
+We reached a contradiction.</p>
+<p>Then we use contradiction to prove the other direction.
+Assume <script type="math/tex">p</script> and <script type="math/tex">p'</script> have a common zero <script type="math/tex">\lambda</script>.
+Then <script type="math/tex">(z-\lambda)</script> is a common divisor of <script type="math/tex">p</script> and <script type="math/tex">p'</script>.
+We reached a contradiction.</p>
 <p>
 <script type="math/tex">\square</script>
 </p>
