@@ -73,7 +73,7 @@ $𝑈 = \{0\}$ or $𝑈 = 𝑉$.
 
 **Proof**:
 
-The statement is correct. We prove by contradition.
+The statement is correct. We prove by contradiction.
 
 Assume $U$ is a subspace and $U \neq \{0\}$ and $U \neq V$.
 
@@ -83,7 +83,7 @@ of $V$ by adding $v_1, \cdots, v_n$.
 Define $T$ such that $T(u_i) = v_1, T(v_j) = v_1$.
 So $T$ is an operator.
 
-Then $U$ is not an invariant under $T$. We reach a contradition.
+Then $U$ is not an invariant under $T$. We reach a contradiction.
 
 $\square$
 
@@ -723,7 +723,7 @@ has no eigenvalues.
 
 **Proof**:
 
-We use contradition.
+We use contradiction.
 
 Assume $\lambda$ is an eigenvalue and $(𝑧_1, 𝑧_2, … )$ is an eigenvector
 So we can find $z_m \neq 0$.
@@ -740,10 +740,10 @@ $$
 \end{align*} 
 $$
 
-If $\lambda = 0$, then $\lambda z_{m+1} = 0 \neq z_m$, so we have contradition.
+If $\lambda = 0$, then $\lambda z_{m+1} = 0 \neq z_m$, so we have contradiction.
 
 If $\lambda \neq 0$, then since $\lambda z_1 = 0$, we have $z_1 = 0$,
-similarly, $z_2 = \cdots = z_m = 0$, we reach a contradition.
+similarly, $z_2 = \cdots = z_m = 0$, we reach a contradiction.
 
 So $T$ has no eigenvalues.
 
@@ -955,7 +955,7 @@ $$
 If $\lambda_1 \neq \lambda_2$, then $u$ and $w$ is independent, so
 $\lambda_3 - \lambda_1 = \lambda_3 - \lambda_2 = 0$.
 
-Then $\lambda_1 = \lambda_2 = \lambda_3$, we have an contradition.
+Then $\lambda_1 = \lambda_2 = \lambda_3$, we have an contradiction.
 
 So $\lambda_1 = \lambda_2$.
 
@@ -1025,7 +1025,7 @@ distinct eigenvalues.
 
 **Proof**:
 
-We prove by contradition.
+We prove by contradiction.
 Assume there are more than $1 + \text{dim range } T$, then
 there are a least $1 + \text{dim range } T$ nonzero eigenvalues.
 
@@ -1045,7 +1045,7 @@ v_1, &\cdots , v_{m+1} \in \text{range } T
 \end{align*} 
 $$
 
-So we reached an contradition.
+So we reached an contradiction.
 
 $\square$
 
@@ -1074,7 +1074,7 @@ eigenvalue of $𝑇$. Prove that 𝜆 = 2 or 𝜆 = 3 or 𝜆 = 4.
 
 **Proof**:
 
-We prove by contradition.
+We prove by contradiction.
 Assume $k$ is an eigenvalue of $𝑇$, where $k \neq 2, 3, 4$.
 If $v \neq 0$ is an eigenvector and $T(v) = k v$, then
 
@@ -1821,7 +1821,7 @@ eigenvector of $u \neq 0$ such that $T|_U(u) = \lambda u$.
 But since $u \in U$, then we also have $T(u) = T|_U(u) = \lambda u$.
 This means $T$ has an eigenvalue $\lambda$ and an eigenvector of $u \neq 0$.
 
-Then we reached an contradition. So if $U \neq \{0\}$, then $U$ is infinite-dimensional.
+Then we reached an contradiction. So if $U \neq \{0\}$, then $U$ is infinite-dimensional.
 
 $\square$
 
@@ -4020,7 +4020,7 @@ $\square$
 Suppose $𝑇 ∈ ℒ(𝐅^5)$ and $\dim 𝐸(8, 𝑇) = 4$. Prove that $𝑇 − 2𝐼$ or 
 $𝑇 − 6𝐼$ is invertible.
 
-**Proof**: We prove by contradition.
+**Proof**: We prove by contradiction.
 
 Assume $𝑇 − 2𝐼$ and $𝑇 − 6𝐼$ are all non-invertible. Then
 $\text{null } T-2I \neq \{0\}$ and $\text{null } T-6I \neq \{0\}$.
@@ -4260,6 +4260,103 @@ Then the minimal polynomial of $T$ is $p(z) = z^2$.
 So it's not diagonalizable.
 
 On the other hand, $T^2 = 0$, so it's diagonalizable.
+
+$\square$
+
+(b) Suppose $𝐅 = 𝐂$, $𝑘$ is a positive integer, and $𝑇 ∈ ℒ(𝑉)$ is invertible.
+Prove that $𝑇$ is diagonalizable if and only if $𝑇^𝑘$ is diagonalizable.
+
+**Proof**:
+
+Let the minimal polynomials of $T, T^k$ be $p$ and $q$ respectively.
+Since $T$ is invertible, so is $T^k$. Then $p, q$'s roots are not zero.
+
+$\Rightarrow$
+
+If $𝑇$ is diagonalizable, then from
+"5.55 conditions equivalent to diagonalizability", we know
+$𝑉$ has a basis consisting of eigenvectors of $𝑇$, say $v_1, \cdots, v_m$.
+and $T(v_i) = \lambda_i v_i$.
+
+Then $T^k(v_i) = \lambda_i^k v_i$. That means $v_i$ is also an eigenvector of $T^k$.
+
+Then again use "5.55 conditions equivalent to diagonalizability", we know
+$T^k$ is diagonalizable. 
+
+$\Leftarrow$
+
+If $𝑇^𝑘$ is diagonalizable, then $q = (z-\lambda_1) \cdots (z-\lambda_m)$, where
+$\lambda_1, \cdots, \lambda_m$ are distinct non-zero complex numbers.
+
+Then $q(T^k) = (T^k-\lambda_1) \cdots (T^k-\lambda_m) = 0$, so $q(z^k)$ is a multiple of $p(z)$.
+
+First note $z^k - \lambda_i = 0$ has $k$ distinct zeros, i.e.
+$(\lambda_i)^{1/k} e^{2 \pi i j / k}, j = 0, \cdots, k-1$.
+
+Then note, if $z_i^k = \lambda_i, z_j^k = \lambda_j$, then $z_i \neq z_j$, since
+$\lambda_i \neq \lambda_j$.
+
+Then we know $q(z^k)$ has $mk$ different zeros. Since $q(z^k)$ can have at most $mk$ zeros, since
+$\deg q(z^k) = mk$. It means $q(z^k)$'s zeros are all distinct.
+So $p(z)$'s zeros are all distinct.
+
+Then using "5.62 necessary and sufficient condition for diagonalizability", we know
+$T$ is also diagonalizable.
+
+$\square$
+
+### 5D.15
+
+Suppose $𝑉$ is a finite-dimensional complex vector space,
+$𝑇 ∈ ℒ(𝑉)$, and $𝑝$
+is the minimal polynomial of $𝑇$. Prove that the following 
+are equivalent.
+
+(a) $𝑇$ is diagonalizable.
+
+(b) There does not exist $𝜆 ∈ 𝐂$ such that $𝑝$ is a polynomial multiple of $(𝑧 − 𝜆)^2$.
+
+(c) $𝑝$ and its derivative $𝑝'$ have no zeros in common.
+
+(d) The greatest common divisor of $𝑝$ and $𝑝'$ is the constant polynomial $1$.
+
+**Proof**:
+
+$(a) \Leftrightarrow (b)$
+
+Since $p$ is over $C$, then from the fundamental
+theorem of algebra, we know
+$p = (𝑧 − 𝜆_1)⋯(𝑧 − 𝜆_𝑚)$.
+
+Then $(b)$ is another way of saying
+$\lambda_1, \cdots, \lambda_m$ are distinct complex
+numbers.
+
+Then use
+"5.62 necessary and sufficient condition for diagonalizability", we know $(a) \Leftrightarrow (b)$.
+
+$(b) \Leftrightarrow (c)$
+
+We have proved $(b) \Leftrightarrow (c)$ in exercise
+4.8 which states:
+Suppose $𝑝 ∈ 𝒫(𝐂)$ has degree $𝑚$. Prove that $𝑝$ has
+$𝑚$ distinct zeros if and
+only if $𝑝$ and its derivative $𝑝'$ have no zeros in
+common.
+
+$(c) \Leftrightarrow (d)$
+
+First we use contradiction to prove $(c) \Rightarrow (d)$.
+Assume the greatest common divisor of $𝑝$ and $𝑝'$ is $q$ which is not a constant polynomial, then
+$\deg q > 0$. Since $q$ is over $C$, from the fundamental theorem of algebra, $q$ has a zero $\lambda$.
+So $(x-\lambda)$ is a divisor of $q$.
+Since $p$ and $p'$ are both multiple of $q$, $\lambda$ is a common zero of them.
+We reached a contradiction.
+
+Then we use contradiction to prove the other direction.
+Assume $p$ and $p'$ have a common zero $\lambda$.
+Then $(z-\lambda)$ is a common divisor of $p$ and $p'$.
+We reached a contradiction.
 
 $\square$
 
